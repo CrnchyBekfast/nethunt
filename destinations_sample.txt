@@ -1,0 +1,35 @@
+# COL334 A1 — A2.1 destination list. One host per line, '#' comments OK.
+# Copy this to destinations.txt and edit — handout wants 10-15 total.
+#
+# Handout starter set (campus):
+am.iitd.ac.in
+www.iitd.ac.in
+moodle.iitd.ac.in
+library.iitd.ac.in
+ipv4.speedtest.iitd.ac.in
+cse.iitd.ac.in
+ocs.iitd.ac.in
+
+
+#
+# Add more IITD department/service sites yourself — every department has
+# one, and so do most services you actually use:
+# civil.iitd.ac.in
+# chemical.iitd.ac.in
+# hostels.iitd.ac.in (or your own hostel's page if it has one)
+# gymkhana.iitd.ac.in
+#
+# Add your own gateway once you know it (from a1_local_snapshot.py):
+10.184.0.1
+#
+# "At least two machines elsewhere on campus" — per prof's confirmation on
+# Piazza, this means find at least 2 MORE distinct internal hops in your
+# topology hunt, not literally traceroute from 3 physical devices. Extra
+# campus destinations (more department sites, services, etc.) satisfy this
+# as long as they reveal new hops beyond what you've already seen.
+#
+# Non-campus fixed targets — always include:
+8.8.8.8
+mit.edu
+uber.com
+store.steampowered.com

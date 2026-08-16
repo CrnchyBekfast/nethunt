@@ -1,0 +1,95 @@
+# COL334 A1 — A2.1 supplementary destinations, derived from a
+# PentestTools subdomain scan of iitd.ac.in (432 resolved names).
+#
+# Filtering applied:
+#  - dropped 7 names resolving off IITD's own
+#    103.27.8.0/22-ish block (3rd-party hosted: alumni CRM, Vercel) —
+#    won't reveal campus routers
+#  - 318 campus-hosted names collapsed to 75 unique
+#    destination IPs (many names share one IP — same trace, same route)
+#  - excluded names you've already traced this session
+#
+# IMPORTANT CAVEAT: these IPs were resolved externally by pentest-tools.com,
+# not from campus. IITD likely runs split-horizon DNS (you've already seen
+# www.iitd.ac.in resolve to an internal IPv6 address from your own Wi-Fi,
+# not this report's 103.27.9.24) — so what a2_traceroute_batch.py actually
+# resolves and traces to may differ from the IP shown in the comment below.
+# That's fine, even useful: it's its own finding if internal and external
+# DNS answers diverge. The hostnames are the useful part of this list, not
+# the IPs — kept in comments for reference only.
+#
+cw.iitd.ac.in  # cluster of 99 names -> 103.27.9.167 (externally resolved)
+bi.iitd.ac.in  # cluster of 32 names -> 103.27.8.175 (externally resolved)
+ee.iitd.ac.in  # cluster of 27 names -> 103.27.8.173 (externally resolved)
+bsa.iitd.ac.in  # cluster of 24 names -> 103.27.8.174 (externally resolved)
+www.cc.iitd.ac.in  # cluster of 15 names -> 103.27.9.36 (externally resolved)
+bhm.iitd.ac.in  # cluster of 14 names -> 103.27.11.246 (externally resolved)
+dos.iitd.ac.in  # cluster of 11 names -> 103.27.8.177 (externally resolved)
+phd.cse.iitd.ac.in  # cluster of 9 names -> 103.27.9.152 (externally resolved)
+odi.iitd.ac.in  # cluster of 7 names -> 103.27.8.63 (externally resolved)
+devclub.iitd.ac.in  # cluster of 3 names -> 103.27.8.85 (externally resolved)
+webmail.iitd.ac.in  # cluster of 2 names -> 103.27.8.10 (externally resolved)
+web.iitd.ac.in  # cluster of 2 names -> 103.27.8.178 (externally resolved)
+vpn.iitd.ac.in  # cluster of 2 names -> 103.27.9.17 (externally resolved)
+home.iitd.ac.in  # cluster of 2 names -> 103.27.9.24 (externally resolved)
+imap.iitd.ac.in  # cluster of 2 names -> 103.27.9.43 (externally resolved)
+docs.iitd.ac.in  # cluster of 2 names -> 103.27.9.179 (externally resolved)
+indest.iitd.ac.in  # cluster of 2 names -> 103.27.10.16 (externally resolved)
+ir.iitd.ac.in  # cluster of 2 names -> 103.27.10.17 (externally resolved)
+dns8.iitd.ac.in  # cluster of 1 names -> 103.27.8.1 (externally resolved)
+vpn2.iitd.ac.in  # cluster of 1 names -> 103.27.8.17 (externally resolved)
+libcat.iitd.ac.in  # cluster of 1 names -> 103.27.8.50 (externally resolved)
+abudhabi.iitd.ac.in  # cluster of 1 names -> 103.27.8.62 (externally resolved)
+ceppay.iitd.ac.in  # cluster of 1 names -> 103.27.8.64 (externally resolved)
+iitdadierp.iitd.ac.in  # cluster of 1 names -> 103.27.8.68 (externally resolved)
+academics2.iitd.ac.in  # cluster of 1 names -> 103.27.8.171 (externally resolved)
+baadal.iitd.ac.in  # cluster of 1 names -> 103.27.8.251 (externally resolved)
+abhaysaarthi.iitd.ac.in  # cluster of 1 names -> 103.27.8.252 (externally resolved)
+caldav.iitd.ac.in  # cluster of 1 names -> 103.27.9.10 (externally resolved)
+info.iitd.ac.in  # cluster of 1 names -> 103.27.9.21 (externally resolved)
+genie.iitd.ac.in  # cluster of 1 names -> 103.27.9.22 (externally resolved)
+gisserver.civil.iitd.ac.in  # cluster of 1 names -> 103.27.9.23 (externally resolved)
+js1.iitd.ac.in  # cluster of 1 names -> 103.27.9.25 (externally resolved)
+js2.iitd.ac.in  # cluster of 1 names -> 103.27.9.26 (externally resolved)
+js3.iitd.ac.in  # cluster of 1 names -> 103.27.9.27 (externally resolved)
+js5.iitd.ac.in  # cluster of 1 names -> 103.27.9.29 (externally resolved)
+js7.iitd.ac.in  # cluster of 1 names -> 103.27.9.31 (externally resolved)
+smtp1.iitd.ac.in  # cluster of 1 names -> 103.27.9.45 (externally resolved)
+admissions.iitd.ac.in  # cluster of 1 names -> 103.27.9.48 (externally resolved)
+proxy.iitd.ac.in  # cluster of 1 names -> 103.27.9.50 (externally resolved)
+admissions.abudhabi.iitd.ac.in  # cluster of 1 names -> 103.27.9.62 (externally resolved)
+aih.cse.iitd.ac.in  # cluster of 1 names -> 103.27.9.101 (externally resolved)
+lipikar.cse.iitd.ac.in  # cluster of 1 names -> 103.27.9.102 (externally resolved)
+mirrors.iitd.ac.in  # cluster of 1 names -> 103.27.9.153 (externally resolved)
+jeecounselling.iitd.ac.in  # cluster of 1 names -> 103.27.9.155 (externally resolved)
+international.iitd.ac.in  # cluster of 1 names -> 103.27.9.165 (externally resolved)
+itmec.iitd.ac.in  # cluster of 1 names -> 103.27.9.171 (externally resolved)
+minio.iitd.ac.in  # cluster of 1 names -> 103.27.9.201 (externally resolved)
+jam2025.iitd.ac.in  # cluster of 1 names -> 103.27.9.215 (externally resolved)
+dns10.iitd.ac.in  # cluster of 1 names -> 103.27.10.1 (externally resolved)
+paniit.iitd.ac.in  # cluster of 1 names -> 103.27.10.15 (externally resolved)
+idp.iitd.ac.in  # cluster of 1 names -> 103.27.10.18 (externally resolved)
+notices.smartcampus.iitd.ac.in  # cluster of 1 names -> 103.27.10.40 (externally resolved)
+smtp2.iitd.ac.in  # cluster of 1 names -> 103.27.10.44 (externally resolved)
+oauth.iitd.ac.in  # cluster of 1 names -> 103.27.10.50 (externally resolved)
+oauth2.iitd.ac.in  # cluster of 1 names -> 103.27.10.51 (externally resolved)
+smtp.iitd.ac.in  # cluster of 1 names -> 103.27.10.54 (externally resolved)
+joaps.iitd.ac.in  # cluster of 1 names -> 103.27.10.172 (externally resolved)
+amritsarovar.iitd.ac.in  # cluster of 1 names -> 103.27.10.244 (externally resolved)
+ecampus.iitd.ac.in  # cluster of 1 names -> 103.27.11.8 (externally resolved)
+coap.iitd.ac.in  # cluster of 1 names -> 103.27.11.13 (externally resolved)
+newcert.iitd.ac.in  # cluster of 1 names -> 103.27.11.36 (externally resolved)
+smtp3.iitd.ac.in  # cluster of 1 names -> 103.27.11.44 (externally resolved)
+smtp4.iitd.ac.in  # cluster of 1 names -> 103.27.11.45 (externally resolved)
+rdv.iitd.ac.in  # cluster of 1 names -> 103.27.11.49 (externally resolved)
+econ.iitd.ac.in  # cluster of 1 names -> 103.27.11.55 (externally resolved)
+cvpn.iitd.ac.in  # cluster of 1 names -> 103.27.11.81 (externally resolved)
+vayu.cse.iitd.ac.in  # cluster of 1 names -> 103.27.11.134 (externally resolved)
+onlineapp.iitd.ac.in  # cluster of 1 names -> 103.27.11.151 (externally resolved)
+app3.iitd.ac.in  # cluster of 1 names -> 103.27.11.153 (externally resolved)
+app1.iitd.ac.in  # cluster of 1 names -> 103.27.11.154 (externally resolved)
+app4.iitd.ac.in  # cluster of 1 names -> 103.27.11.155 (externally resolved)
+app2.iitd.ac.in  # cluster of 1 names -> 103.27.11.156 (externally resolved)
+onlineadmin.iitd.ac.in  # cluster of 1 names -> 103.27.11.157 (externally resolved)
+app7.iitd.ac.in  # cluster of 1 names -> 103.27.11.159 (externally resolved)
+eofficecrlesigngateway.iitd.ac.in  # cluster of 1 names -> 103.27.11.247 (externally resolved)

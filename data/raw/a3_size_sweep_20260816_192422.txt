@@ -1,0 +1,379 @@
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-16 19:24:22
+======================================================================
+
+[2026-08-16 19:24:51] $ ping -n 30 -l 64 10.184.0.1
+
+Pinging 10.184.0.1 with 64 bytes of data:
+Reply from 10.184.0.1: bytes=64 time=8ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=8ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=77ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=169ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=64 time=2ms TTL=255
+
+Ping statistics for 10.184.0.1:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 169ms, Average = 11ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:25:24] $ ping -n 30 -l 256 10.184.0.1
+
+Pinging 10.184.0.1 with 256 bytes of data:
+Reply from 10.184.0.1: bytes=256 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=1ms TTL=255
+Request timed out.
+Reply from 10.184.0.1: bytes=256 time=15ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=24ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=9ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=55ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=9ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=9ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=23ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=256 time=7ms TTL=255
+
+Ping statistics for 10.184.0.1:
+    Packets: Sent = 30, Received = 29, Lost = 1 (3% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 55ms, Average = 7ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:25:53] $ ping -n 30 -l 512 10.184.0.1
+
+Pinging 10.184.0.1 with 512 bytes of data:
+Reply from 10.184.0.1: bytes=512 time=34ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=11ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=44ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=12ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=8ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=512 time=2ms TTL=255
+
+Ping statistics for 10.184.0.1:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 44ms, Average = 5ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:26:23] $ ping -n 30 -l 1024 10.184.0.1
+
+Pinging 10.184.0.1 with 1024 bytes of data:
+Reply from 10.184.0.1: bytes=1024 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=8ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=5ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=47ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=7ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1024 time=4ms TTL=255
+
+Ping statistics for 10.184.0.1:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 47ms, Average = 4ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:26:59] $ ping -n 30 -l 1400 10.184.0.1
+
+Pinging 10.184.0.1 with 1400 bytes of data:
+Reply from 10.184.0.1: bytes=1400 time=3ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.1: bytes=1400 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=2ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.1: bytes=1400 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=3ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.1: bytes=1400 time=6ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=65ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.1: bytes=1400 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=8ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=1400 time=4ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.1: bytes=1400 time=5ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.1: bytes=1400 time=8ms TTL=255
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+Reply from 10.184.0.13: TTL expired during reassembly.
+
+Ping statistics for 10.184.0.1:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 65ms, Average = 7ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:27:29] $ ping -n 30 -l 64 8.8.8.8
+
+Pinging 8.8.8.8 with 64 bytes of data:
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=60ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=61ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=59ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=64 time=55ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 55ms, Maximum = 61ms, Average = 56ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:27:58] $ ping -n 30 -l 256 8.8.8.8
+
+Pinging 8.8.8.8 with 256 bytes of data:
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=60ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=60ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=64ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=62ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=256 time=56ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 55ms, Maximum = 64ms, Average = 56ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:28:27] $ ping -n 30 -l 512 8.8.8.8
+
+Pinging 8.8.8.8 with 512 bytes of data:
+Reply from 8.8.8.8: bytes=512 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=61ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=67ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=60ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=512 time=56ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 55ms, Maximum = 67ms, Average = 56ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:28:57] $ ping -n 30 -l 1024 8.8.8.8
+
+Pinging 8.8.8.8 with 1024 bytes of data:
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=59ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=62ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=60ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=63ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=59ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=1024 time=56ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 55ms, Maximum = 63ms, Average = 56ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:29:57] $ ping -n 30 -l 1400 8.8.8.8
+!! timed out
+----------------------------------------------------------------------
+

@@ -1,0 +1,254 @@
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-16 19:18:17
+======================================================================
+
+[2026-08-16 19:19:06] $ ping -n 50 10.184.0.1
+
+Pinging 10.184.0.1 with 32 bytes of data:
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=9ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=20ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=7ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=4ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=8ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=1ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=3ms TTL=255
+Reply from 10.184.0.1: bytes=32 time=2ms TTL=255
+
+Ping statistics for 10.184.0.1:
+    Packets: Sent = 50, Received = 50, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 20ms, Average = 2ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:19:59] $ ping -n 50 www.iitd.ac.in
+
+Pinging www.iitd.ac.in [2001:df4:e000:29::212] with 32 bytes of data:
+Reply from 2001:df4:e000:29::212: time=23ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=8ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=6ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=28ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=7ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=5ms 
+Request timed out.
+Reply from 2001:df4:e000:29::212: time=6ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=8ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=19ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+
+Ping statistics for 2001:df4:e000:29::212:
+    Packets: Sent = 50, Received = 49, Lost = 1 (2% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 28ms, Average = 3ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:20:53] $ ping -n 50 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=104ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=65ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=67ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=66ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=61ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=61ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=64ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=61ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Request timed out.
+Reply from 8.8.8.8: bytes=32 time=61ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=79ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=67ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=64ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=63ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 50, Received = 49, Lost = 1 (2% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 55ms, Maximum = 104ms, Average = 59ms
+
+----------------------------------------------------------------------
+
+[2026-08-16 19:22:23] $ ping -n 50 www.iitb.ac.in
+!! timed out
+----------------------------------------------------------------------
+
+[2026-08-16 19:23:12] $ ping -n 50 www.mit.edu
+
+Pinging e9566.dscb.akamaiedge.net [2600:140f:4:1a7::255e] with 32 bytes of data:
+Reply from 2600:140f:4:1a7::255e: time=37ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=37ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=37ms 
+Reply from 2600:140f:4:1a7::255e: time=37ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=39ms 
+Reply from 2600:140f:4:1a7::255e: time=39ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=47ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=42ms 
+Reply from 2600:140f:4:1a7::255e: time=42ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=40ms 
+Reply from 2600:140f:4:1a7::255e: time=38ms 
+Reply from 2600:140f:4:1a7::255e: time=38ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=40ms 
+Reply from 2600:140f:4:1a7::255e: time=38ms 
+Reply from 2600:140f:4:1a7::255e: time=51ms 
+Reply from 2600:140f:4:1a7::255e: time=84ms 
+Reply from 2600:140f:4:1a7::255e: time=46ms 
+Reply from 2600:140f:4:1a7::255e: time=43ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=37ms 
+Reply from 2600:140f:4:1a7::255e: time=43ms 
+Reply from 2600:140f:4:1a7::255e: time=41ms 
+Reply from 2600:140f:4:1a7::255e: time=49ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+Reply from 2600:140f:4:1a7::255e: time=38ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=34ms 
+Reply from 2600:140f:4:1a7::255e: time=38ms 
+Reply from 2600:140f:4:1a7::255e: time=35ms 
+Reply from 2600:140f:4:1a7::255e: time=36ms 
+
+Ping statistics for 2600:140f:4:1a7::255e:
+    Packets: Sent = 50, Received = 50, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 34ms, Maximum = 84ms, Average = 38ms
+
+----------------------------------------------------------------------
+

@@ -1,0 +1,18 @@
+timestamp,location,ssid,bssid,band,channel,signal
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_Secure_GUEST,84:f1:47:27:4c:4b,5GHz,44,43%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_Secure_GUEST,08:45:d1:62:70:cb,5GHz,64,91%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_Secure_GUEST,08:45:d1:62:70:c4,2.4GHz,11,96%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_Secure_GUEST,84:f1:47:27:4c:44,2.4GHz,1,80%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_Secure_GUEST,a4:9b:cd:ea:eb:84,2.4GHz,6,70%
+2026-08-16 18:56:31,"WB-05, Girnar",eduroam,84:f1:47:27:4c:4e,5GHz,44,43%
+2026-08-16 18:56:31,"WB-05, Girnar",eduroam,08:45:d1:62:70:ce,5GHz,64,91%
+2026-08-16 18:56:31,"WB-05, Girnar",eduroam,08:45:d1:62:70:c1,2.4GHz,11,96%
+2026-08-16 18:56:31,"WB-05, Girnar",eduroam,84:f1:47:27:4c:41,2.4GHz,1,80%
+2026-08-16 18:56:31,"WB-05, Girnar",eduroam,a4:9b:cd:ea:eb:81,2.4GHz,6,70%
+2026-08-16 18:56:31,"WB-05, Girnar",,08:45:d1:62:70:c3,2.4GHz,11,96%
+2026-08-16 18:56:31,"WB-05, Girnar",,84:f1:47:27:4c:43,2.4GHz,1,78%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_WIFI,08:45:d1:62:70:cf,5GHz,64,93%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_WIFI,84:f1:47:27:4c:4f,5GHz,44,43%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_WIFI,84:f1:47:27:4c:40,2.4GHz,1,80%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_WIFI,08:45:d1:62:70:c0,2.4GHz,11,96%
+2026-08-16 18:56:31,"WB-05, Girnar",IITD_WIFI,a4:9b:cd:ea:eb:80,2.4GHz,6,70%

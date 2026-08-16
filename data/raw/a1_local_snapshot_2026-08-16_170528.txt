@@ -1,0 +1,187 @@
+Who: Ritwik Sehrawat, 2024AM10227
+When: 2026-08-16 17:05:28
+Where: WB-05, Girnar
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-16 17:05:32
+Guessed T1 (default gateway, IPv4-preferring): 10.184.0.1
+  -> verify by eye against the interface/route output below
+  -> verify hop 1 of the traceroute below matches this IP
+Supports: A1 diagram (device/interface/gateway/DNS), A1 whois-owner tags for first 3 public hops, A4 evidence item(s)
+======================================================================
+
+$ ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Thunderbolt
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9 for OpenVPN Connect
+   Physical Address. . . . . . . . . : 00-FF-09-23-CA-1A
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) Ethernet Connection (16) I219-LM
+   Physical Address. . . . . . . . . : 58-11-22-3E-0A-CC
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter OpenVPN Connect DCO Adapter:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : OpenVPN Data Channel Offload
+   Physical Address. . . . . . . . . : 
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : F4-A4-75-EA-62-8B
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : F6-A4-75-EA-62-8A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : iitd.ac.in
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6 AX201 160MHz
+   Physical Address. . . . . . . . . : 2A-01-D9-32-79-85
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2001:df4:e000:3fd2:5678:3c7e:eeb:8578(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2001:df4:e000:3fd2:9198:1e4f:748c:eda2(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::c72f:5f5e:dc25:f5f4%12(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.184.26.122(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.224.0
+   Lease Obtained. . . . . . . . . . : Sunday, August 16, 2026 2:29:44 PM
+   Lease Expires . . . . . . . . . . : Sunday, August 16, 2026 8:01:47 PM
+   Default Gateway . . . . . . . . . : fe80::255:242:1%12
+                                       10.184.0.1
+   DHCP Server . . . . . . . . . . . : 10.7.172.209
+   DHCPv6 IAID . . . . . . . . . . . : 150250613
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2A-22-03-FB-58-11-22-3E-0A-CC
+   DNS Servers . . . . . . . . . . . : 2001:df4:e000:26::202
+                                       2001:df4:e000:29::104
+                                       2001:df4:e000:29::105
+                                       10.7.172.202
+                                       10.10.1.4
+                                       10.10.1.5
+                                       10.10.2.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : F4-A4-75-EA-62-8E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+
+$ route print
+===========================================================================
+Interface List
+  3...00 ff 09 23 ca 1a ......TAP-Windows Adapter V9 for OpenVPN Connect
+ 18...58 11 22 3e 0a cc ......Intel(R) Ethernet Connection (16) I219-LM
+ 14...........................OpenVPN Data Channel Offload
+  4...f4 a4 75 ea 62 8b ......Microsoft Wi-Fi Direct Virtual Adapter
+  8...f6 a4 75 ea 62 8a ......Microsoft Wi-Fi Direct Virtual Adapter #2
+ 12...2a 01 d9 32 79 85 ......Intel(R) Wi-Fi 6 AX201 160MHz
+  5...f4 a4 75 ea 62 8e ......Bluetooth Device (Personal Area Network)
+  1...........................Software Loopback Interface 1
+===========================================================================
+
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+          0.0.0.0          0.0.0.0       10.184.0.1    10.184.26.122     35
+       10.184.0.0    255.255.224.0         On-link     10.184.26.122    291
+    10.184.26.122  255.255.255.255         On-link     10.184.26.122    291
+    10.184.31.255  255.255.255.255         On-link     10.184.26.122    291
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link     10.184.26.122    291
+  255.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+  255.255.255.255  255.255.255.255         On-link     10.184.26.122    291
+===========================================================================
+Persistent Routes:
+  None
+
+IPv6 Route Table
+===========================================================================
+Active Routes:
+ If Metric Network Destination      Gateway
+ 12    291 ::/0                     fe80::255:242:1
+  1    331 ::1/128                  On-link
+ 12    291 2001:df4:e000:3fd2::/64  On-link
+ 12    291 2001:df4:e000:3fd2:5678:3c7e:eeb:8578/128
+                                    On-link
+ 12    291 2001:df4:e000:3fd2:9198:1e4f:748c:eda2/128
+                                    On-link
+ 12    291 fe80::/64                On-link
+ 12    291 fe80::c72f:5f5e:dc25:f5f4/128
+                                    On-link
+  1    331 ff00::/8                 On-link
+ 12    291 ff00::/8                 On-link
+===========================================================================
+Persistent Routes:
+  None
+
+
+[default command, per handout appendix]
+$ tracert -d -h 10 www.iitd.ac.in
+
+Tracing route to www.iitd.ac.in [2001:df4:e000:29::212]
+over a maximum of 10 hops:
+
+  1     2 ms     5 ms     2 ms  2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf 
+  2     3 ms     2 ms     2 ms  2001:df4:e000:26::24 
+  3     3 ms     2 ms     2 ms  2001:df4:e000:29::212 
+
+Trace complete.
+
+
+[supplementary — default trace above had no IPv4 hops to whois, likely an IPv6-preferring resolve; NOT a replacement for the default command above, just an addition]
+$ tracert -4 -d -h 10 www.iitd.ac.in
+
+Tracing route to www.iitd.ac.in [10.10.211.212]
+over a maximum of 10 hops:
+
+  1     2 ms     2 ms     1 ms  10.184.0.13 
+  2     2 ms     3 ms     1 ms  10.254.236.26 
+  3     1 ms     3 ms     1 ms  10.10.211.212 
+
+Trace complete.
+
+
+--- whois: first 3 public IPv4 hops ---
+(no public IPv4 hops found within the first 10 of either trace — try a farther --confirm-target, e.g. www.mit.edu, or note this as a finding: your gateway/ISP may be handing you a very short, all-private-or-IPv6 path to this target)

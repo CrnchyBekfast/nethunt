@@ -1,0 +1,21 @@
+from_ip,to_ip,seen_in_n_traces,dests
+2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,2001:df4:e000:26::24,2,am.iitd.ac.in; www.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:29::213,1,am.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:29::212,1,www.iitd.ac.in
+10.184.0.13,10.254.236.26,4,ipv4.speedtest.iitd.ac.in; library.iitd.ac.in; moodle.iitd.ac.in; ocs.iitd.ac.in
+10.184.0.13,10.254.208.6,1,cse.iitd.ac.in
+10.184.0.13,10.255.109.100,3,8.8.8.8; store.steampowered.com; uber.com
+10.254.236.26,10.10.17.1,1,moodle.iitd.ac.in
+10.254.236.26,10.17.8.92,1,library.iitd.ac.in
+10.254.236.26,10.10.172.250,1,ipv4.speedtest.iitd.ac.in
+10.254.236.26,10.10.17.25,1,ocs.iitd.ac.in
+10.254.208.6,10.208.20.2,1,cse.iitd.ac.in
+10.255.109.100,10.255.107.3,3,8.8.8.8; store.steampowered.com; uber.com
+10.255.107.3,10.119.233.65,3,8.8.8.8; store.steampowered.com; uber.com
+10.119.233.65,10.1.207.69,2,8.8.8.8; uber.com
+10.119.233.65,10.119.234.162,1,store.steampowered.com
+10.1.207.69,10.1.200.137,2,8.8.8.8; uber.com
+10.1.200.137,10.255.238.122,1,8.8.8.8
+10.1.200.137,10.255.238.254,1,uber.com
+10.255.238.122,10.152.7.214,1,8.8.8.8
+10.255.238.254,10.152.7.214,1,uber.com

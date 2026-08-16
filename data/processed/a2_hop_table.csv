@@ -1,0 +1,23 @@
+hop_ip,appears_in_traces,positions,rtt_min,rtt_avg,rtt_max,suggested_role
+10.184.0.13,8.8.8.8; cse.iitd.ac.in; ipv4.speedtest.iitd.ac.in; library.iitd.ac.in; moodle.iitd.ac.in; ocs.iitd.ac.in; store.steampowered.com; uber.com,moodle.iitd.ac.in:1; library.iitd.ac.in:1; ipv4.speedtest.iitd.ac.in:1; cse.iitd.ac.in:1; ocs.iitd.ac.in:1; 8.8.8.8:1; uber.com:1; store.steampowered.com:1,1.0,4.12,18.0,candidate: mid-path — inspect manually
+10.254.236.26,ipv4.speedtest.iitd.ac.in; library.iitd.ac.in; moodle.iitd.ac.in; ocs.iitd.ac.in,moodle.iitd.ac.in:2; library.iitd.ac.in:2; ipv4.speedtest.iitd.ac.in:2; ocs.iitd.ac.in:2,1.0,1.5,2.0,candidate: mid-path — inspect manually
+2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,am.iitd.ac.in; mit.edu; www.iitd.ac.in,am.iitd.ac.in:1; www.iitd.ac.in:1; mit.edu:1,2.0,5.33,12.0,candidate: mid-path — inspect manually
+10.255.109.100,8.8.8.8; store.steampowered.com; uber.com,8.8.8.8:2; uber.com:2; store.steampowered.com:2,2.0,2.33,3.0,candidate: mid-path — inspect manually
+10.255.107.3,8.8.8.8; store.steampowered.com; uber.com,8.8.8.8:3; uber.com:3; store.steampowered.com:3,2.0,3.67,5.0,candidate: mid-path — inspect manually
+10.119.233.65,8.8.8.8; store.steampowered.com; uber.com,8.8.8.8:4; uber.com:4; store.steampowered.com:4,2.0,4.67,9.0,candidate: mid-path — inspect manually
+2001:df4:e000:26::24,am.iitd.ac.in; www.iitd.ac.in,am.iitd.ac.in:2; www.iitd.ac.in:2,3.0,4.0,5.0,candidate: destination-specific / edge hop
+10.1.207.69,8.8.8.8; uber.com,8.8.8.8:5; uber.com:5,41.0,41.5,42.0,candidate: destination-specific / edge hop
+10.1.200.137,8.8.8.8; uber.com,8.8.8.8:6; uber.com:6,42.0,44.5,47.0,candidate: destination-specific / edge hop
+10.152.7.214,8.8.8.8; uber.com,8.8.8.8:8; uber.com:8,39.0,43.0,47.0,candidate: destination-specific / edge hop
+2001:df4:e000:29::213,am.iitd.ac.in,am.iitd.ac.in:3,2.0,2.0,2.0,candidate: destination-specific / edge hop
+2001:df4:e000:29::212,www.iitd.ac.in,www.iitd.ac.in:3,2.0,2.0,2.0,candidate: destination-specific / edge hop
+10.10.17.1,moodle.iitd.ac.in,moodle.iitd.ac.in:3,11.0,11.0,11.0,candidate: destination-specific / edge hop
+10.17.8.92,library.iitd.ac.in,library.iitd.ac.in:3,3.0,3.0,3.0,candidate: destination-specific / edge hop
+10.10.172.250,ipv4.speedtest.iitd.ac.in,ipv4.speedtest.iitd.ac.in:3,2.0,2.0,2.0,candidate: destination-specific / edge hop
+10.254.208.6,cse.iitd.ac.in,cse.iitd.ac.in:2,2.0,2.0,2.0,candidate: destination-specific / edge hop
+10.208.20.2,cse.iitd.ac.in,cse.iitd.ac.in:3,5.0,5.0,5.0,candidate: destination-specific / edge hop
+10.10.17.25,ocs.iitd.ac.in,ocs.iitd.ac.in:3,7.0,7.0,7.0,candidate: destination-specific / edge hop
+10.184.0.1,10.184.0.1,10.184.0.1:1,1.0,1.0,1.0,candidate: destination-specific / edge hop
+10.255.238.122,8.8.8.8,8.8.8.8:7,39.0,39.0,39.0,candidate: destination-specific / edge hop
+10.255.238.254,uber.com,uber.com:7,43.0,43.0,43.0,candidate: destination-specific / edge hop
+10.119.234.162,store.steampowered.com,store.steampowered.com:6,4.0,4.0,4.0,candidate: destination-specific / edge hop

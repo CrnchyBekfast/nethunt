@@ -1,0 +1,9 @@
+matplotlib>=3.7
+networkx>=3.0
+
+# Not pip-installable — must be on PATH separately, and the assignment
+# requires you to install these anyway for Part B:
+#   tshark / dumpcap / capinfos  (ships with Wireshark)
+#   whois                        (usually preinstalled on Linux/macOS;
+#                                  on Windows use an online whois lookup
+#                                  and paste the result in by hand)

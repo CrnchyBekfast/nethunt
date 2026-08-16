@@ -1,0 +1,197 @@
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-16 17:54:28
+======================================================================
+
+[2026-08-16 17:54:30] $ tracert -d -h 20 am.iitd.ac.in
+
+Tracing route to am.iitd.ac.in [2001:df4:e000:29::213]
+over a maximum of 20 hops:
+
+  1     2 ms     2 ms    15 ms  2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf 
+  2     5 ms     4 ms     3 ms  2001:df4:e000:26::24 
+  3     2 ms     1 ms     2 ms  2001:df4:e000:29::213 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:32] $ tracert -d -h 20 www.iitd.ac.in
+
+Tracing route to www.iitd.ac.in [2001:df4:e000:29::212]
+over a maximum of 20 hops:
+
+  1     2 ms     3 ms     4 ms  2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf 
+  2     3 ms     2 ms     2 ms  2001:df4:e000:26::24 
+  3     2 ms     1 ms     1 ms  2001:df4:e000:29::212 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:34] $ tracert -d -h 20 moodle.iitd.ac.in
+
+Tracing route to moodle.iitd.ac.in [10.10.17.1]
+over a maximum of 20 hops:
+
+  1     3 ms     2 ms     3 ms  10.184.0.13 
+  2     2 ms     3 ms     1 ms  10.254.236.26 
+  3    11 ms     9 ms    30 ms  10.10.17.1 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:36] $ tracert -d -h 20 library.iitd.ac.in
+
+Tracing route to library.iitd.ac.in [10.17.8.92]
+over a maximum of 20 hops:
+
+  1    18 ms     7 ms     6 ms  10.184.0.13 
+  2     2 ms     6 ms     2 ms  10.254.236.26 
+  3     3 ms     1 ms     4 ms  10.17.8.92 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:38] $ tracert -d -h 20 ipv4.speedtest.iitd.ac.in
+
+Tracing route to ipv4.speedtest.iitd.ac.in [10.10.172.250]
+over a maximum of 20 hops:
+
+  1     3 ms     3 ms     1 ms  10.184.0.13 
+  2     1 ms     1 ms     1 ms  10.254.236.26 
+  3     2 ms     2 ms     2 ms  10.10.172.250 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:41] $ tracert -d -h 20 cse.iitd.ac.in
+
+Tracing route to cse.iitd.ac.in [10.208.20.2]
+over a maximum of 20 hops:
+
+  1     1 ms     2 ms     3 ms  10.184.0.13 
+  2     2 ms     2 ms     2 ms  10.254.208.6 
+  3     5 ms     1 ms     1 ms  10.208.20.2 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:43] $ tracert -d -h 20 ocs.iitd.ac.in
+
+Tracing route to ocs.iitd.ac.in [10.10.17.25]
+over a maximum of 20 hops:
+
+  1     2 ms     5 ms     1 ms  10.184.0.13 
+  2     1 ms     2 ms     2 ms  10.254.236.26 
+  3     7 ms     1 ms     1 ms  10.10.17.25 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:43] $ tracert -d -h 20 10.184.0.1
+
+Tracing route to 10.184.0.1 over a maximum of 20 hops
+
+  1     1 ms     2 ms     2 ms  10.184.0.1 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:54:54] $ tracert -d -h 20 8.8.8.8
+
+Tracing route to 8.8.8.8 over a maximum of 20 hops
+
+  1     2 ms     1 ms     3 ms  10.184.0.13 
+  2     2 ms     2 ms     2 ms  10.255.109.100 
+  3     4 ms     4 ms     3 ms  10.255.107.3 
+  4     3 ms     3 ms     3 ms  10.119.233.65 
+  5    42 ms    41 ms    46 ms  10.1.207.69 
+  6    47 ms    41 ms    42 ms  10.1.200.137 
+  7    39 ms    40 ms    39 ms  10.255.238.122 
+  8    39 ms    38 ms    40 ms  10.152.7.214 
+  9    41 ms    40 ms    41 ms  72.14.204.62 
+ 10    41 ms    41 ms    40 ms  142.251.76.33 
+ 11    43 ms    43 ms    55 ms  108.170.234.157 
+ 12    40 ms    41 ms    39 ms  8.8.8.8 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:55:30] $ tracert -d -h 20 mit.edu
+
+Tracing route to mit.edu [2600:140f:201:688::255e]
+over a maximum of 20 hops:
+
+  1    12 ms     3 ms     1 ms  2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf 
+  2     7 ms     5 ms     4 ms  fe80::b60c:25ff:fee0:4011 
+  3     2 ms     2 ms     2 ms  2405:8a00:a:2::c6 
+  4     2 ms     3 ms     3 ms  2405:8a00:a:2::c5 
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7     6 ms     6 ms     5 ms  2404:a800:1a00:209::2c9 
+  8    67 ms    67 ms    68 ms  2404:a800::89 
+  9    54 ms    54 ms    55 ms  2600:140f:401:400::241 
+ 10    38 ms    33 ms    32 ms  2600:140f:401:404::1 
+ 11    32 ms    32 ms    33 ms  2600:140f:401:1201:: 
+ 12    35 ms    35 ms    37 ms  2600:140f:401:1202::1 
+ 13    36 ms    36 ms   126 ms  2600:140f:401:80e::1 
+ 14    33 ms    33 ms    34 ms  2600:140f:201:688::255e 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:55:39] $ tracert -d -h 20 uber.com
+
+Tracing route to uber.com [69.48.216.66]
+over a maximum of 20 hops:
+
+  1     2 ms     1 ms     2 ms  10.184.0.13 
+  2     2 ms     1 ms     2 ms  10.255.109.100 
+  3     5 ms     5 ms     6 ms  10.255.107.3 
+  4     9 ms     3 ms     3 ms  10.119.233.65 
+  5    41 ms    41 ms    41 ms  10.1.207.69 
+  6    42 ms    42 ms    43 ms  10.1.200.137 
+  7    43 ms    40 ms    42 ms  10.255.238.254 
+  8    47 ms    42 ms    41 ms  10.152.7.214 
+  9    42 ms    41 ms    41 ms  69.48.216.66 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
+[2026-08-16 17:56:27] $ tracert -d -h 20 store.steampowered.com
+
+Tracing route to store.steampowered.com [23.222.248.111]
+over a maximum of 20 hops:
+
+  1     2 ms     3 ms     1 ms  10.184.0.13 
+  2     3 ms     2 ms     3 ms  10.255.109.100 
+  3     2 ms     3 ms     2 ms  10.255.107.3 
+  4     2 ms     1 ms     2 ms  10.119.233.65 
+  5     *        *        *     Request timed out.
+  6     4 ms     4 ms     4 ms  10.119.234.162 
+  7     5 ms    11 ms     3 ms  14.143.159.145 
+  8     *        *        *     Request timed out.
+  9     *        *        *     Request timed out.
+ 10    42 ms    43 ms    43 ms  14.143.59.206 
+ 11    41 ms    40 ms    40 ms  104.70.119.25 
+ 12    41 ms    43 ms    42 ms  23.32.8.25 
+ 13    41 ms    40 ms    47 ms  23.32.8.18 
+ 14    42 ms    42 ms    44 ms  23.32.8.5 
+ 15    40 ms    41 ms    44 ms  23.197.28.1 
+ 16    53 ms    50 ms    45 ms  23.222.248.111 
+
+Trace complete.
+
+----------------------------------------------------------------------
+
