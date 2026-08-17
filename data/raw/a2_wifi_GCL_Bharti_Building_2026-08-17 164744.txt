@@ -1,0 +1,193 @@
+Location: GCL, Bharti Building
+When: 2026-08-17 16:47:44
+
+ 
+Interface name : Wi-Fi 
+There are 5 networks currently visible. 
+
+SSID 1 : JioAirfiberA6
+    Network type            : Infrastructure
+    Authentication          : WPA2-Personal
+    Encryption              : CCMP 
+    BSSID 1                 : 84:9c:a4:da:46:f0
+         Signal             : 22%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 124 
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 6
+         Other rates (Mbps) : 9 12 18 24 36 48 54
+
+SSID 2 : IITD_WIFI
+    Network type            : Infrastructure
+    Authentication          : WPA3-Enterprise
+    Encryption              : CCMP 
+    BSSID 1                 : a0:23:9f:fc:69:4b
+         Signal             : 50%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 60 
+         Bss Load:
+             Connected Stations:         41
+             Channel Utilization:        22 (8 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+    BSSID 2                 : a0:23:9f:fc:c2:cb
+         Signal             : 91%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 100 
+         Bss Load:
+             Connected Stations:         35
+             Channel Utilization:        22 (8 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+
+SSID 3 : IITD_IOT
+    Network type            : Infrastructure
+    Authentication          : Open
+    Encryption              : None 
+    BSSID 1                 : a0:23:9f:fc:69:4c
+         Signal             : 50%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 60 
+         Bss Load:
+             Connected Stations:         41
+             Channel Utilization:        22 (8 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+    BSSID 2                 : a0:23:9f:fc:c2:cc
+         Signal             : 93%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 100 
+         Bss Load:
+             Connected Stations:         36
+             Channel Utilization:        25 (9 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+
+SSID 4 : eduroam
+    Network type            : Infrastructure
+    Authentication          : WPA2-Enterprise
+    Encryption              : CCMP 
+    BSSID 1                 : a0:23:9f:fc:69:4d
+         Signal             : 53%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 60 
+         Bss Load:
+             Connected Stations:         41
+             Channel Utilization:        22 (8 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+    BSSID 2                 : a0:23:9f:fc:c2:cd
+         Signal             : 93%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 100 
+         Bss Load:
+             Connected Stations:         36
+             Channel Utilization:        25 (9 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+    BSSID 3                 : a0:23:9f:fc:c2:c2
+         Signal             : 92%  
+         Radio type         : 802.11n
+         Band               : 2.4 GHz
+         Channel            : 11 
+         Bss Load:
+             Connected Stations:         2
+             Channel Utilization:        53 (20 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 18 24 36 48 54
+    BSSID 4                 : a0:23:9f:fc:69:42
+         Signal             : 67%  
+         Radio type         : 802.11n
+         Band               : 2.4 GHz
+         Channel            : 6 
+         Bss Load:
+             Connected Stations:         5
+             Channel Utilization:        61 (23 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 18 24 36 48 54
+    BSSID 5                 : 70:df:2f:04:a9:e2
+         Signal             : 53%  
+         Radio type         : 802.11n
+         Band               : 2.4 GHz
+         Channel            : 6 
+         Bss Load:
+             Connected Stations:         1
+             Channel Utilization:        53 (20 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 18 24 36 48 54
+
+SSID 5 : IITD_Secure_GUEST
+    Network type            : Infrastructure
+    Authentication          : WPA2-Enterprise
+    Encryption              : CCMP 
+    BSSID 1                 : a0:23:9f:fc:69:4e
+         Signal             : 50%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 60 
+         Bss Load:
+             Connected Stations:         41
+             Channel Utilization:        22 (8 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+    BSSID 2                 : a0:23:9f:fc:c2:ce
+         Signal             : 93%  
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 100 
+         Bss Load:
+             Connected Stations:         36
+             Channel Utilization:        25 (9 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 24
+         Other rates (Mbps) : 9 18 36 48 54
+    BSSID 3                 : a0:23:9f:fc:c2:c1
+         Signal             : 92%  
+         Radio type         : 802.11n
+         Band               : 2.4 GHz
+         Channel            : 11 
+         Bss Load:
+             Connected Stations:         2
+             Channel Utilization:        53 (20 %)
+             Medium Available Capacity:  23437 (749984 us/s)
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 12 18 24 36 48 54
+
