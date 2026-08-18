@@ -163,14 +163,27 @@ def run_cmd(cmd, log, timeout=120):
 
 
 def measurements(log):
-    win = platform.system().lower().startswith("win")
+    system = platform.system().lower()
+    win = system.startswith("win")
+    mac = system == "darwin"
     log.write("=== fixed measurements ===")
 
     log.write("-- interface configuration --")
-    run_cmd(["ipconfig", "/all"] if win else ["ip", "addr"], log)
+    if win:
+        run_cmd(["ipconfig", "/all"], log)
+    elif mac:
+        run_cmd(["ifconfig"], log)
+    else:
+        run_cmd(["ip", "addr"], log)
 
     log.write("-- routing table --")
-    run_cmd(["route", "print"] if win else ["ip", "route"], log)
+    if win:
+        run_cmd(["route", "print"], log)
+    elif mac:
+        # IPv4 table only — same job as Linux `ip route` (not `ip -6 route`).
+        run_cmd(["netstat", "-nr", "-f", "inet"], log)
+    else:
+        run_cmd(["ip", "route"], log)
 
     for tag, host in TARGETS:
         log.write(f"-- ping {tag} {host} --")
