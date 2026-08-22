@@ -1,0 +1,61 @@
+Non-authoritative answer:
+Server:  UnKnown
+Address:  2001:df4:e000:26::202
+
+Name:    www.iitd.ac.in
+Addresses:  2001:df4:e000:29::212
+	  10.10.211.212
+
+---default (no -4/-6)---
+
+Pinging www.iitd.ac.in [10.10.211.212] with 1400 bytes of data:
+Packet needs to be fragmented but DF set.
+Packet needs to be fragmented but DF set.
+Packet needs to be fragmented but DF set.
+
+Ping statistics for 10.10.211.212:
+    Packets: Sent = 3, Received = 0, Lost = 3 (100% loss),
+---explicit -4---
+
+Pinging www.iitd.ac.in [10.10.211.212] with 1400 bytes of data:
+Packet needs to be fragmented but DF set.
+Packet needs to be fragmented but DF set.
+Packet needs to be fragmented but DF set.
+
+Ping statistics for 10.10.211.212:
+    Packets: Sent = 3, Received = 0, Lost = 3 (100% loss),
+---explicit -6---
+
+The option -f is only supported for IPv4.
+
+---no -f, no -4/-6 (should show natural AF preference)---
+
+Pinging www.iitd.ac.in [2001:df4:e000:29::212] with 1400 bytes of data:
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+
+Ping statistics for 2001:df4:e000:29::212:
+    Packets: Sent = 3, Received = 3, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 2ms, Average = 1ms
+---bare hostname iitd.ac.in (no www), no -f---
+
+Pinging iitd.ac.in [2001:df4:e000:29::212] with 1400 bytes of data:
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=2ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+
+Ping statistics for 2001:df4:e000:29::212:
+    Packets: Sent = 3, Received = 3, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 2ms, Average = 1ms
+---bare iitd.ac.in with -f---
+
+Pinging iitd.ac.in [10.10.211.212] with 1400 bytes of data:
+Packet needs to be fragmented but DF set.
+Packet needs to be fragmented but DF set.
+Packet needs to be fragmented but DF set.
+
+Ping statistics for 10.10.211.212:
+    Packets: Sent = 3, Received = 0, Lost = 3 (100% loss),

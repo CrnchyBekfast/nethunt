@@ -49,9 +49,28 @@ TARGETS = {
 # placeholders so the plotting script doesn't crash.
 APPROX_DISTANCE_KM = {
     "T1": 0,          # one hop, effectively on-campus
-    "T2": None,        # TODO: on-campus, should be small but not literally zero
-    "T3": None,        # TODO: 8.8.8.8 is anycast — traceroute it and see which
-                        #       city/PoP you actually land in, then look that up
+    # T2 (www.iitd.ac.in) stays entirely on-campus end to end (tracert -4
+    # from Wi-Fi/WB-05 never leaves 10.x/2001:df4:e000::/48 — confirmed
+    # 2026-08-20, see data/raw/a2_traceroutes_20260821_*.txt). IIT Delhi's
+    # campus is ~320 acres (~1.3 sq km) per multiple sources (e.g.
+    # https://www.collegebatch.com/reviews/35733-indian-institute-of-technology-new-delhi,
+    # https://vidyamandir.com/studyhub/iit-delhi/), so max possible
+    # straight-line span is under ~1.5 km. 0.8 km used as a rough
+    # hostel-to-CSC/data-center midpoint estimate — cite the campus-area
+    # source, not this number, in the report; it's a placeholder shape,
+    # not a measured distance.
+    "T2": 0.8,
+    # T3 (8.8.8.8) is anycast. Traced 2026-08-20 from Wi-Fi/WB-05: last
+    # hop before Google's network is a Reliance-Jio-registered hop, RTT
+    # to 8.8.8.8 is consistently ~39-40ms across 5 repeated traces (see
+    # data/raw/lb_hunt/repeat_8888.txt). Mumbai is India's primary
+    # international/peering gateway (most submarine cable landings +
+    # NIXI/GPX Mumbai; Chennai is the secondary landing point) — see
+    # https://en.wikipedia.org/wiki/Mumbai_IX and PeeringDB. No PTR/RDAP
+    # data pinned the exact PoP city (Google doesn't publish it), so this
+    # is an inference from India's internet topology, not a confirmed
+    # location — treat as your best-effort estimate and say so.
+    "T3": 1150,        # Delhi-Mumbai great-circle order of magnitude
     "T4": 1100,        # given in handout
     "T5": 12000,       # given in handout
 }

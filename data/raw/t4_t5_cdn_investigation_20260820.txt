@@ -1,0 +1,98 @@
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-20 21:40 - 22:05 IST
+======================================================================
+
+SUPPLEMENTARY INVESTIGATION — why does T4 (IIT Bombay) get 0/50 ping
+replies in a3_ping_sweep_20260816_191817.csv, and why is T5's (MIT)
+measured RTT (median 36ms, see same CSV) impossibly fast for a claimed
+12,000 km distance?
+
+--- T4: 0/50 ping replies — down, or something else? ---
+$ nslookup www.iitb.ac.in          -> 103.21.124.133
+$ ping -n 5 www.iitb.ac.in         -> 5/5 "Request timed out."
+$ tracert -d -h 25 www.iitb.ac.in
+  1-13: normal hops through campus + long-haul (10.184.0.13 ... 10.1.207.121
+        ... 10.10.10.1, RTT climbs from ~2ms to ~40ms around hop 8, same
+        "long jump" pattern seen on the 8.8.8.8 path)
+  14-20: 100% "Request timed out." — total silence, never reaches the
+         destination or gets a Time-Exceeded from anything closer in.
+$ curl -v -k https://www.iitb.ac.in/   -> HTTP 200, full page, ~1s total,
+  served via Varnish (X-Varnish, Via: 1.1 varnish, X-Generator: IITB)
+
+whois (RDAP) on 103.21.124.133:
+  name: IITB-IN, handle 103.21.124.0-103.21.127.255, country IN,
+  registrant "Indian Institute of Technology Bombay" — this is IITB's
+  OWN address space, not a CDN/front (ruled that hypothesis out
+  explicitly by checking).
+
+FINDING — IIT Bombay's site is real, up, and fast over HTTPS the whole
+time; their network/firewall drops ICMP echo (ping) entirely and also
+suppresses ICMP Time-Exceeded far enough upstream that even traceroute
+goes fully dark past hop 13. This is a deliberate perimeter policy
+difference between IITD and IITB, not a fault in the toolkit or a
+downed target — T4's "0 replies" IS the finding, and a3_ping_sweep's
+row for T4 is accurately reporting a real (interesting) result, not a
+broken run. Supplementary TCP-connect-time samples (20x, via curl
+--max-time 8 -w '%{time_connect}') to substitute for RTT since ICMP is
+unusable: see data/raw/lb_hunt/t4_tcp_connect_rtt.csv — 46-75ms for 19
+of 20 samples (one 1.06s outlier, likely a fresh-connection/routing
+blip), median ~50ms. Use this, clearly labeled as a TCP-handshake proxy
+and NOT an ICMP ping, if T4 needs a number for the A3.1 plot.
+
+--- T5: median 36ms RTT claimed for a target "12,000 km" away ---
+Physical sanity check first: fiber propagation speed is ~2x10^5 km/s.
+A 36ms round trip = 18ms one-way = at most ~3,600 km of fiber one-way,
+even assuming a perfectly straight cable and zero processing delay.
+That's under a third of the claimed 12,000 km straight-line distance to
+Boston — 36ms to MIT's actual campus is not physically possible over
+any real fiber route. Something else is being measured.
+
+$ nslookup www.mit.edu
+  Non-authoritative answer, but the REAL answer is here:
+  Aliases:  www.mit.edu -> www.mit.edu.edgekey.net -> e9566.dscb.akamaiedge.net
+  Addresses: 23.9.209.154, 2600:140f:7200:383::255e, 2600:140f:7200:388::255e
+$ ping -n 5 www.mit.edu
+  5/5 replies, 35-40ms, avg 37ms — matches the original sweep's 36ms
+  median essentially exactly.
+
+FINDING — www.mit.edu is not MIT's own server. It's a CNAME chain
+straight into Akamai's CDN (*.akamaiedge.net). The ping never leaves
+Akamai's edge network; it's answered by whichever Akamai edge node is
+closest to this vantage point (almost certainly in India, given the
+~37ms RTT), not by a machine in Cambridge, MA. The handout's T5
+distance figure (12,000 km, "given directly") describes where MIT
+actually is, but it is NOT what a ping to www.mit.edu measures once a
+CDN is in front of the origin.
+
+Cross-check with the bare domain (no "www."):
+$ nslookup mit.edu
+  Aliases: none — Addresses: 23.37.51.87, 2600:140f:201:68e::255e,
+  2600:140f:201:688::255e (a DIFFERENT Akamai edge cluster —
+  "201:68e" vs "7200:383" — same CDN, different edge node)
+$ tracert -4 -d -h 20 mit.edu   (full trace in
+  data/raw/a1_whois_mit_edu_public_hops_20260820.txt)
+  -> 18 real hops, final RTT ~177-193ms, still almost certainly a
+     (farther) Akamai edge, not literal Cambridge, MA, but MUCH more
+     consistent with genuine long-haul international transit than the
+     www-prefixed name's 37ms.
+
+So the exact same registered domain, queried with two different
+hostnames one hop apart ("mit.edu" vs "www.mit.edu"), gets Akamai-
+steered to two edge nodes roughly 5x apart in RTT (37ms vs ~180ms).
+This is a clean demonstration of anycast/CDN steering being hostname-
+sensitive, and it means neither number is really "the distance to
+MIT" — both are "the distance to whichever cache answered."
+
+IMPLICATION FOR A3.1's plot / A5's findings — the RTT-vs-distance plot
+as currently built pairs a CDN-edge RTT (~36ms) with the handout's
+origin-server distance (12,000 km). That point will look like an
+outlier below the fitted line (way faster than the T1-T3 trend would
+predict for 12,000 km) — which is real, reproducible, and explainable,
+not measurement noise. Worth calling out explicitly rather than
+silently trusting the handout's T4/T5 distance labels: for CDN-fronted
+domains, "traceroute it first to see which city/PoP you actually land
+in before you estimate a distance" (the README's own advice for T3)
+turns out to matter just as much for T5, and the handout didn't apply
+that caveat to itself when it handed out 12,000 km as a given.

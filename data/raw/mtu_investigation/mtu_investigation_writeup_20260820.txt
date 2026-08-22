@@ -1,0 +1,157 @@
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-20 21:00 - 21:35 IST
+======================================================================
+
+SUPPLEMENTARY INVESTIGATION — what is actually enforcing the 1372-byte
+ICMP payload ceiling found in a3_pmtu_20260816_193718.txt?
+
+That earlier file concluded: "Clean MTU boundary: the network explicitly
+told us the packet was too big and DF meant it couldn't split it. Path
+MTU discovery is working as designed here." This session re-opens that
+conclusion and shows it is most likely WRONG in the way that matters:
+nothing in the network ever saw those oversized packets. Steps below,
+in order, each with the command run and raw result.
+
+--- Step 1: is 1400 a link property, not a discovered path property? ---
+$ netsh interface ipv4 show subinterfaces
+
+      MTU  MediaSenseState      Bytes In     Bytes Out  Interface
+----------  ---------------  ------------  ------------  -------------
+4294967295                1             0        903331  Loopback Pseudo-Interface 1
+      1500                5             0             0  Local Area Connection
+      1400                1    5986847851     700703999  Wi-Fi
+      1500                5             0             0  Ethernet
+      1500                5             0             0  OpenVPN Connect DCO Adapter
+      1500                5             0             0  Local Area Connection* 1
+      1500                5             0             0  Bluetooth Network Connection
+      1500                5             0             0  Local Area Connection* 2
+
+-> The Wi-Fi adapter's IPv4 link MTU is statically 1400. Every other
+   adapter on the same machine (Ethernet, the OpenVPN virtual adapter,
+   loopback) is the Ethernet-standard 1500. This is a LOCAL interface
+   property, queryable with zero packets sent — it isn't something
+   ping's DF probing "discovered" out on the path, it's just the ceiling
+   ping was always going to hit before a packet ever left the machine.
+   1372 (payload) + 8 (ICMP header) + 20 (IPv4 header) = 1400 exactly —
+   matches the adapter MTU to the byte.
+
+--- Step 2: rule out DHCP option 26 (Interface MTU) pushing this ---
+Captured the DHCP handshake live during a release/renew on the Wi-Fi
+adapter:
+$ tshark -i Wi-Fi -f "udp port 67 or udp port 68" -a duration:20 \
+    -w dhcp_renew_capture_20260820_2126.pcapng
+$ ipconfig /release "Wi-Fi" ; ipconfig /renew "Wi-Fi"
+
+Result: got back the same lease (10.184.20.98, server 10.7.172.209,
+3h lease / 900s renewal / 1800s rebind). Full option dump of the OFFER
+(and, by extension, the earlier ACK for the same lease):
+  Option 53 DHCP Message Type
+  Option 1  Subnet Mask       255.255.224.0
+  Option 3  Router            10.184.0.1
+  Option 6  DNS               10.7.172.202, 10.10.1.4, 10.10.1.5, 10.10.2.2
+  Option 12 Host Name         thunderbolt
+  Option 15 Domain Name       iitd.ac.in
+  Option 51 Lease Time        10800s
+  Option 54 Server Identifier 10.7.172.209
+  Option 58 Renewal Time      900s
+  Option 59 Rebinding Time    1800s
+  Option 61 Client Identifier
+  Option 255 End
+
+No Option 26 (Interface MTU) anywhere in the OFFER. IITD's DHCP server
+is not the one telling this laptop to run at 1400 — whatever's doing it
+is happening below/outside DHCP.
+
+--- Step 3: does a "failing" DF probe actually reach the wire at all? ---
+Captured on the Wi-Fi adapter, ICMP only, to 8.8.8.8, while firing one
+known-good (1372B) and one known-"failing" (1373B) DF ping back to back:
+$ tshark -i Wi-Fi -f "icmp and host 8.8.8.8" -a duration:12 \
+    -w icmp_wire_check_1372vs1373_20260820_2130.pcapng
+$ ping -n 2 -f -l 1372 8.8.8.8   -> 2/2 replies, both ~26-27ms
+$ ping -n 2 -f -l 1373 8.8.8.8   -> "Packet needs to be fragmented but DF set." x2
+
+Capture contents (frame#, t, ip.len, icmp.type, frame.len):
+  1  0.000  1400  8(echo request)  1414
+  2  0.027  1400  0(echo reply)    1418
+  3  1.015  1400  8(echo request)  1414
+  4  1.041  1400  0(echo reply)    1418
+
+Exactly 4 packets total — both round trips for the 1372B pings, and
+NOTHING AT ALL for either 1373B attempt. If a router somewhere on the
+path had rejected an oversized packet, we'd see one 1373B echo-request
+leave this NIC and one ICMPv4 Type 3 Code 4 ("Fragmentation Needed")
+come back from whatever hop enforced it. We see neither. The 1373B
+packets never reached the NIC — Windows' IP stack refused to hand them
+to the driver because they exceed the adapter's own configured MTU
+(standard local behavior, same as Linux's EMSGSIZE on a DF send larger
+than the egress interface MTU). ping.exe prints the identical string
+("Packet needs to be fragmented but DF set.") for this local rejection
+as it would for a genuine on-wire ICMP Frag-Needed reply, which is why
+the original a3_pmtu run mistook this for real network PMTU discovery.
+
+CORRECTION to a3_pmtu_20260816_193718.txt's conclusion: this was NOT
+"the network explicitly told us the packet was too big." No hop was
+ever asked. The real question is upstream of that — see step 4.
+
+--- Step 4: is the 1400 clamp IPv4-specific, or a wireless/PHY limit? ---
+$ Get-NetIPInterface -InterfaceAlias "Wi-Fi"
+  ifIndex AddressFamily NlMtu ConnectionState
+  12      IPv6          1500  Connected
+  12      IPv4          1400  Connected
+
+Same physical radio, same adapter, same AP association — IPv6 reports
+the standard 1500 MTU. Confirmed empirically, not just via netsh:
+
+$ ping -6 -n 3 -l 1452 2001:4860:4860::8888   (Google public DNS, IPv6)
+  3/3 replies, 5-143ms — a 1452B ICMPv6 payload (1480B on the wire,
+  ABOVE the IPv4-equivalent 1400B ceiling) goes through with no
+  complaint, over the identical link, in the same minute.
+
+So: this is not an 802.11 framing limit, not a driver/radio constraint,
+not a wireless-controller CAPWAP/tunnel overhead reservation (that would
+hit both address families equally, since both ride the same 802.11
+frames) — it is specific to the IPv4 stack/route on this interface.
+
+--- Step 5: rule out a manual/leftover local override ---
+$ Get-ItemProperty "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\
+    Parameters\Interfaces\{61564C92-F8E4-4A16-A9A5-1DBF21BB5B3A}"
+  -> MTU value: empty/unset.
+
+No persisted per-adapter MTU override in the registry (that's where a
+manual `netsh interface ipv4 set subinterface ... mtu=1400
+store=persistent` would leave a mark, e.g. from earlier ad-hoc PMTU
+troubleshooting in this same assignment). It isn't a leftover manual
+change either. Also checked for a third-party NDIS filter driver
+(NAC/Cloudpath/AnyConnect-style agents commonly clamp MTU on the
+adapter they bind to) via:
+$ Get-NetAdapterBinding -Name "Wi-Fi"
+  -> only standard Microsoft components + Npcap (added by Wireshark
+  itself for this investigation). No foreign filter driver bound to
+  Wi-Fi. Nothing installed on this machine is doing it either.
+
+--- Working conclusion (evidence-backed, not hand-wavy) ---
+The 1400B IPv4 ceiling is real, reproducible, and interface-scoped —
+but it is enforced entirely on THIS machine's IP stack, before any
+packet reaches the campus network, is NOT pushed via DHCP, is IPv4-only
+on a link where IPv6 is untouched, and has no local registry/software
+cause we could find. That combination (interface-level + address-family-
+specific + not DHCP + not local software) most plausibly means Windows'
+NDIS/WLAN stack is being told a reduced MTU by something at driver
+level in response to the AP/controller association itself — but
+confirming that would require inspecting 802.11 management/association
+frames, which the handout's rules of engagement explicitly forbid
+(no monitor-mode capture). Recorded here as the honest limit of what
+could be verified non-invasively, not as a solved mystery.
+
+Practical upshot for the report: A3.2's "1372B is the path MTU to
+8.8.8.8" claim should be rewritten as "1372B is the local Wi-Fi
+adapter's IPv4 MTU ceiling" — it's the same number, but the causal
+story is completely different, and it means the earlier size-sweep
+plot's "PMTU boundary" annotation is describing a local interface
+setting, not something learned from the path to T1/T3 specifically
+(expect the exact same 1372B ceiling against literally any IPv4
+destination from this vantage point, which is exactly what the T1 and
+T3 runs already showed — same threshold for a 1-hop target and a
+~12-hop target is itself a clue this was never about the path).

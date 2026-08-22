@@ -1,0 +1,93 @@
+[identity proof — per course Piazza guidance, not a placard]
+  whoami: thunderbolt\awnit
+  hostname: Thunderbolt
+  captured: 2026-08-20 21:09 IST
+======================================================================
+
+SUPPLEMENTARY to A1 whois — the original a1_local_snapshot.py run found
+NO public IPv4 hops within 10 hops to www.iitd.ac.in (expected: that's
+an entirely on-campus-hosted destination, so of course the whole path
+stays private/campus IPv6 — there's no public hop to find on THAT
+target, full stop). Re-running against an actually-external target
+(mit.edu, per the handout's own T5) to get real public-hop whois
+evidence and — as a side effect — pin down exactly where this laptop's
+traffic leaves IITD's network.
+
+$ tracert -4 -d -h 20 mit.edu
+
+Tracing route to mit.edu [23.37.51.87]
+over a maximum of 20 hops:
+
+  1     3 ms     4 ms     2 ms  10.184.0.13
+  2     4 ms     7 ms     3 ms  10.255.109.100
+  3     7 ms     6 ms     6 ms  10.255.107.3
+  4    18 ms     5 ms     3 ms  10.119.233.65
+  5     *        *        *     Request timed out.
+  6     6 ms     5 ms     7 ms  10.119.234.162
+  7     7 ms     7 ms     6 ms  136.232.148.177     <- first PUBLIC hop
+  8     *        *        *     Request timed out.
+  9    43 ms    47 ms    47 ms  103.198.140.176
+ 10   167 ms   164 ms   168 ms  103.198.140.81
+ 11   170 ms   169 ms   171 ms  23.210.52.214
+ 12     *        *        *     Request timed out.
+ 13   181 ms   183 ms   182 ms  23.197.78.155
+ 14   193 ms   188 ms   182 ms  87.245.214.193
+ 15     *        *        *     Request timed out.
+ 16     *        *        *     Request timed out.
+ 17     *        *        *     Request timed out.
+ 18   177 ms   178 ms   177 ms  23.37.51.87
+
+Trace complete.
+
+FINDING — the IITD boundary crossing on this path is between hop 6
+(10.119.234.162, still RFC1918 private, campus-internal) and hop 7
+(136.232.148.177, first public IPv4 address). Every hop up to and
+including hop 6 is private-addressed; every hop from 7 onward is
+public. This is a cleaner, more literal answer to A1's "where does your
+packet cross the IITD boundary" than the www.iitd.ac.in run gave,
+because that target's path never leaves campus at all.
+
+--- whois (RDAP) for the first 3 public IPv4 hops, per A1's ask ---
+Used RDAP (RFC 7484 / IETF's modern WHOIS-over-HTTPS, no local whois
+binary needed on Windows) against APNIC directly:
+  $ curl https://rdap.apnic.net/ip/136.232.148.177
+  $ curl https://rdap.apnic.net/ip/103.198.140.176
+  $ curl https://rdap.apnic.net/ip/103.198.140.81
+
+Hop 7 — 136.232.148.177:
+  name:    RELIANCEJIO-IN
+  handle:  136.232.0.0 - 136.233.255.255
+  country: IN
+  entities: Reliance Jio Infocomm Limited (registrant/technical/admin),
+            IRT-RELIANCEJIO-IN (abuse contact)
+  -> IITD's upstream transit for this path is Reliance Jio, handed off
+     within India.
+
+Hop 9 — 103.198.140.176:
+  name:    RJIPL-SG
+  handle:  103.198.140.0 - 103.198.140.255
+  country: SG                                    <- registered in Singapore
+  entities: Reliance Jio Infocomm Pte Ltd administrator, IRT-RJIPL-SG
+
+Hop 10 — 103.198.140.81:
+  name:    RJIPL-SG
+  handle:  103.198.140.0 - 103.198.140.255
+  country: SG
+  entities: same as above (RJIPL-SG block)
+
+FINDING — hops 9 and 10 sit in the same /24, registered to Reliance
+Jio's Singapore entity (RJIPL-SG, not the India entity from hop 7), and
+between those two hops in the SAME /24 the RTT jumps from ~43-47ms to
+~164-168ms — a ~120ms single-hop increase. That is far too large to be
+queueing/processing delay on a single router; it's consistent with a
+real India-to-Singapore submarine-cable-length hop happening exactly
+here, with hop 9's reply likely still coming from a domestically-sited
+router that merely carries a Singapore-block address, before hop 10
+becomes the actual Singapore-sited router. Combined with hop 13
+(23.197.78.155) and hop 14 (87.245.214.193) sitting in Akamai-adjacent
+ranges (23.x is a well-known Akamai block; mit.edu's final answer
+23.37.51.87 is also in Akamai's 23.x space) — the likely real path is
+IITD -> Reliance Jio India -> Reliance Jio Singapore -> Akamai edge,
+i.e. mit.edu is served off an Akamai CDN node, not a direct MIT-owned
+server, and IITD reaches it via a commodity Jio path through Singapore
+rather than any academic-network (NKN/ERNET) peering.

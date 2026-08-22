@@ -1,21 +1,113 @@
 from_ip,to_ip,seen_in_n_traces,dests
-2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,2001:df4:e000:26::24,2,am.iitd.ac.in; www.iitd.ac.in
-2001:df4:e000:26::24,2001:df4:e000:29::213,1,am.iitd.ac.in
+2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,3,am.iitd.ac.in; mit.edu; www.iitd.ac.in
+2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,2001:df4:e000:26::24,8,am.iitd.ac.in; bi.iitd.ac.in; bsa.iitd.ac.in; chemistry.iitd.ac.in; mech.iitd.ac.in; physics.iitd.ac.in; textile.iitd.ac.in; web.iitd.ac.in
+2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf,2001:df4:e000:26::23,5,csc.iitd.ac.in; dos.iitd.ac.in; home.iitd.ac.in; maths.iitd.ac.in; www.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:26::24,1,am.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:29::213,2,am.iitd.ac.in; bsa.iitd.ac.in
 2001:df4:e000:26::24,2001:df4:e000:29::212,1,www.iitd.ac.in
-10.184.0.13,10.254.236.26,4,ipv4.speedtest.iitd.ac.in; library.iitd.ac.in; moodle.iitd.ac.in; ocs.iitd.ac.in
-10.184.0.13,10.254.208.6,1,cse.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:29::215,1,bi.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:29::250,1,web.iitd.ac.in
+2001:df4:e000:26::24,2001:df4:e000:29::211,4,chemistry.iitd.ac.in; mech.iitd.ac.in; physics.iitd.ac.in; textile.iitd.ac.in
+2001:df4:e000:29::213,2001:df4:e000:29::213,1,am.iitd.ac.in
+2001:df4:e000:26::23,2001:df4:e000:26::24,1,www.iitd.ac.in
+2001:df4:e000:26::23,2001:df4:e000:29::216,3,csc.iitd.ac.in; dos.iitd.ac.in; maths.iitd.ac.in
+2001:df4:e000:26::23,2001:df4:e000:29::212,1,home.iitd.ac.in
+2001:df4:e000:29::212,2001:df4:e000:29::212,1,www.iitd.ac.in
+10.184.0.13,10.184.0.13,7,8.8.8.8; cse.iitd.ac.in; gisserver.civil.iitd.ac.in; ipv4.speedtest.iitd.ac.in; library.iitd.ac.in; moodle.iitd.ac.in; ocs.iitd.ac.in
+10.184.0.13,10.254.236.26,32,abhaysaarthi.iitd.ac.in; abudhabi.iitd.ac.in; academics2.iitd.ac.in; admissions.abudhabi.iitd.ac.in; amritsarovar.iitd.ac.in; app3.iitd.ac.in; app4.iitd.ac.in; baadal.iitd.ac.in; ceppay.iitd.ac.in; coap.iitd.ac.in; docs.iitd.ac.in; econ.iitd.ac.in; idp.iitd.ac.in; imap.iitd.ac.in; ipv4.speedtest.iitd.ac.in; jam2025.iitd.ac.in; joaps.iitd.ac.in; js5.iitd.ac.in; libcat.iitd.ac.in; library.iitd.ac.in; minio.iitd.ac.in; moodle.iitd.ac.in; newcert.iitd.ac.in; ocs.iitd.ac.in; odi.iitd.ac.in; onlineadmin.iitd.ac.in; onlineapp.iitd.ac.in; smtp.iitd.ac.in; smtp1.iitd.ac.in; smtp2.iitd.ac.in; smtp3.iitd.ac.in; www.cc.iitd.ac.in
+10.184.0.13,10.254.208.6,3,cse.iitd.ac.in; genie.iitd.ac.in; phd.cse.iitd.ac.in
 10.184.0.13,10.255.109.100,3,8.8.8.8; store.steampowered.com; uber.com
+10.184.0.13,10.254.236.6,24,app1.iitd.ac.in; app2.iitd.ac.in; app7.iitd.ac.in; bhm.iitd.ac.in; biotech.iitd.ac.in; caldav.iitd.ac.in; chemical.iitd.ac.in; civil.iitd.ac.in; design.iitd.ac.in; devclub.iitd.ac.in; dns10.iitd.ac.in; dns8.iitd.ac.in; ecampus.iitd.ac.in; ee.iitd.ac.in; eofficecrlesigngateway.iitd.ac.in; iitdadierp.iitd.ac.in; international.iitd.ac.in; ir.iitd.ac.in; itmec.iitd.ac.in; jeecounselling.iitd.ac.in; js7.iitd.ac.in; mirrors.iitd.ac.in; oauth.iitd.ac.in; oauth2.iitd.ac.in
+10.184.0.13,10.254.230.6,1,gisserver.civil.iitd.ac.in
+10.184.0.13,10.254.222.6,1,js1.iitd.ac.in
+10.184.0.13,10.254.237.6,3,aih.cse.iitd.ac.in; lipikar.cse.iitd.ac.in; vayu.cse.iitd.ac.in
+10.184.0.13,10.254.217.6,1,paniit.iitd.ac.in
+10.184.0.13,10.113.30.12,1,hpc.iitd.ac.in
+10.254.236.26,10.254.236.26,3,ipv4.speedtest.iitd.ac.in; library.iitd.ac.in; moodle.iitd.ac.in
 10.254.236.26,10.10.17.1,1,moodle.iitd.ac.in
 10.254.236.26,10.17.8.92,1,library.iitd.ac.in
 10.254.236.26,10.10.172.250,1,ipv4.speedtest.iitd.ac.in
-10.254.236.26,10.10.17.25,1,ocs.iitd.ac.in
+10.254.236.26,10.254.236.6,1,ocs.iitd.ac.in
+10.254.236.26,10.7.10.1,1,www.cc.iitd.ac.in
+10.254.236.26,10.10.17.21,1,odi.iitd.ac.in
+10.254.236.26,10.7.172.190,1,imap.iitd.ac.in
+10.254.236.26,10.10.7.6,1,docs.iitd.ac.in
+10.254.236.26,10.17.7.85,1,libcat.iitd.ac.in
+10.254.236.26,10.10.7.17,1,abudhabi.iitd.ac.in
+10.254.236.26,10.10.17.20,1,ceppay.iitd.ac.in
+10.254.236.26,10.10.17.6,1,academics2.iitd.ac.in
+10.254.236.26,10.7.2.101,1,baadal.iitd.ac.in
+10.254.236.26,10.10.79.3,1,abhaysaarthi.iitd.ac.in
+10.254.236.26,10.10.12.11,1,js5.iitd.ac.in
+10.254.236.26,10.7.172.183,2,smtp.iitd.ac.in; smtp1.iitd.ac.in
+10.254.236.26,10.10.174.117,1,admissions.abudhabi.iitd.ac.in
+10.254.236.26,10.7.172.15,1,minio.iitd.ac.in
+10.254.236.26,10.17.6.66,1,jam2025.iitd.ac.in
+10.254.236.26,10.10.12.20,1,idp.iitd.ac.in
+10.254.236.26,10.7.172.186,1,smtp2.iitd.ac.in
+10.254.236.26,10.17.7.102,1,joaps.iitd.ac.in
+10.254.236.26,10.10.12.252,1,amritsarovar.iitd.ac.in
+10.254.236.26,10.10.11.13,1,coap.iitd.ac.in
+10.254.236.26,10.10.17.7,1,newcert.iitd.ac.in
+10.254.236.26,10.7.172.182,1,smtp3.iitd.ac.in
+10.254.236.26,10.17.51.220,1,econ.iitd.ac.in
+10.254.236.26,10.17.50.204,1,onlineapp.iitd.ac.in
+10.254.236.26,10.17.51.217,1,app3.iitd.ac.in
+10.254.236.26,10.17.51.128,1,app4.iitd.ac.in
+10.254.236.26,10.17.50.156,1,onlineadmin.iitd.ac.in
+10.10.17.1,10.10.17.1,1,moodle.iitd.ac.in
+10.17.8.92,10.17.8.92,1,library.iitd.ac.in
+10.10.172.250,10.10.172.250,1,ipv4.speedtest.iitd.ac.in
+10.254.208.6,10.254.208.6,1,cse.iitd.ac.in
 10.254.208.6,10.208.20.2,1,cse.iitd.ac.in
+10.254.208.6,10.208.20.4,1,phd.cse.iitd.ac.in
+10.254.208.6,10.208.20.3,1,genie.iitd.ac.in
+10.208.20.2,10.208.20.2,1,cse.iitd.ac.in
+10.254.236.6,10.10.17.25,1,ocs.iitd.ac.in
+10.254.236.6,10.10.211.211,1,ee.iitd.ac.in
+10.254.236.6,10.7.10.101,2,bhm.iitd.ac.in; chemical.iitd.ac.in
+10.254.236.6,10.17.6.85,1,devclub.iitd.ac.in
+10.254.236.6,10.17.50.146,1,ir.iitd.ac.in
+10.254.236.6,10.10.7.42,1,dns8.iitd.ac.in
+10.254.236.6,10.10.17.10,1,iitdadierp.iitd.ac.in
+10.254.236.6,10.7.172.189,1,caldav.iitd.ac.in
+10.254.236.6,10.10.12.14,1,js7.iitd.ac.in
+10.254.236.6,10.10.30.11,1,mirrors.iitd.ac.in
+10.254.236.6,10.10.174.115,1,jeecounselling.iitd.ac.in
+10.254.236.6,10.17.10.72,1,international.iitd.ac.in
+10.254.236.6,10.10.174.112,1,itmec.iitd.ac.in
+10.254.236.6,10.10.7.62,1,dns10.iitd.ac.in
+10.254.236.6,10.10.12.101,1,oauth.iitd.ac.in
+10.254.236.6,10.10.12.102,1,oauth2.iitd.ac.in
+10.254.236.6,10.10.172.8,1,ecampus.iitd.ac.in
+10.254.236.6,10.17.51.194,1,app1.iitd.ac.in
+10.254.236.6,10.17.5.60,1,app2.iitd.ac.in
+10.254.236.6,10.17.7.218,1,app7.iitd.ac.in
+10.254.236.6,10.7.73.209,1,eofficecrlesigngateway.iitd.ac.in
+10.254.236.6,10.10.17.2,3,biotech.iitd.ac.in; civil.iitd.ac.in; design.iitd.ac.in
+10.10.17.25,10.10.17.25,1,ocs.iitd.ac.in
+10.184.0.1,10.184.0.1,1,10.184.0.1
+10.255.109.100,10.255.109.100,1,8.8.8.8
 10.255.109.100,10.255.107.3,3,8.8.8.8; store.steampowered.com; uber.com
+10.255.107.3,10.255.107.3,1,8.8.8.8
 10.255.107.3,10.119.233.65,3,8.8.8.8; store.steampowered.com; uber.com
+10.119.233.65,10.119.233.65,1,8.8.8.8
 10.119.233.65,10.1.207.69,2,8.8.8.8; uber.com
 10.119.233.65,10.119.234.162,1,store.steampowered.com
+10.1.207.69,10.1.207.69,1,8.8.8.8
 10.1.207.69,10.1.200.137,2,8.8.8.8; uber.com
+10.1.200.137,10.1.200.137,1,8.8.8.8
 10.1.200.137,10.255.238.122,1,8.8.8.8
 10.1.200.137,10.255.238.254,1,uber.com
+10.255.238.122,10.255.238.122,1,8.8.8.8
 10.255.238.122,10.152.7.214,1,8.8.8.8
+10.152.7.214,10.152.7.214,1,8.8.8.8
 10.255.238.254,10.152.7.214,1,uber.com
+10.254.230.6,10.254.230.6,1,gisserver.civil.iitd.ac.in
+10.254.230.6,10.230.28.31,1,gisserver.civil.iitd.ac.in
+10.230.28.31,10.230.28.31,1,gisserver.civil.iitd.ac.in
+10.254.222.6,10.222.82.5,1,js1.iitd.ac.in
+10.254.237.6,10.237.21.223,1,aih.cse.iitd.ac.in
+10.254.237.6,10.237.27.94,1,lipikar.cse.iitd.ac.in
+10.254.237.6,10.237.23.188,1,vayu.cse.iitd.ac.in
+10.254.217.6,10.217.116.2,1,paniit.iitd.ac.in

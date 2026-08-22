@@ -1,0 +1,12 @@
+chemical.iitd.ac.in
+civil.iitd.ac.in
+csc.iitd.ac.in
+hpc.iitd.ac.in
+physics.iitd.ac.in
+mech.iitd.ac.in
+textile.iitd.ac.in
+design.iitd.ac.in
+biotech.iitd.ac.in
+maths.iitd.ac.in
+chemistry.iitd.ac.in
+gisserver.civil.iitd.ac.in
