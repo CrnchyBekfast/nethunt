@@ -1,0 +1,35 @@
+PING 10.184.0.13 (10.184.0.13): 1400 data bytes
+1408 bytes from 10.184.0.13: icmp_seq=0 ttl=255 time=27.498 ms
+1408 bytes from 10.184.0.13: icmp_seq=1 ttl=255 time=6.367 ms
+1408 bytes from 10.184.0.13: icmp_seq=2 ttl=255 time=208.428 ms
+1408 bytes from 10.184.0.13: icmp_seq=3 ttl=255 time=7.418 ms
+1408 bytes from 10.184.0.13: icmp_seq=4 ttl=255 time=7.308 ms
+1408 bytes from 10.184.0.13: icmp_seq=5 ttl=255 time=7.418 ms
+1408 bytes from 10.184.0.13: icmp_seq=6 ttl=255 time=3.404 ms
+1408 bytes from 10.184.0.13: icmp_seq=7 ttl=255 time=4.001 ms
+1408 bytes from 10.184.0.13: icmp_seq=8 ttl=255 time=6.622 ms
+1408 bytes from 10.184.0.13: icmp_seq=9 ttl=255 time=11.740 ms
+1408 bytes from 10.184.0.13: icmp_seq=10 ttl=255 time=3.137 ms
+1408 bytes from 10.184.0.13: icmp_seq=11 ttl=255 time=4.775 ms
+1408 bytes from 10.184.0.13: icmp_seq=12 ttl=255 time=3.212 ms
+1408 bytes from 10.184.0.13: icmp_seq=13 ttl=255 time=6.438 ms
+1408 bytes from 10.184.0.13: icmp_seq=14 ttl=255 time=4.399 ms
+1408 bytes from 10.184.0.13: icmp_seq=15 ttl=255 time=50.265 ms
+1408 bytes from 10.184.0.13: icmp_seq=16 ttl=255 time=88.048 ms
+1408 bytes from 10.184.0.13: icmp_seq=17 ttl=255 time=7.506 ms
+1408 bytes from 10.184.0.13: icmp_seq=18 ttl=255 time=8.431 ms
+1408 bytes from 10.184.0.13: icmp_seq=19 ttl=255 time=3.149 ms
+1408 bytes from 10.184.0.13: icmp_seq=20 ttl=255 time=3.349 ms
+1408 bytes from 10.184.0.13: icmp_seq=21 ttl=255 time=6.955 ms
+1408 bytes from 10.184.0.13: icmp_seq=22 ttl=255 time=8.974 ms
+1408 bytes from 10.184.0.13: icmp_seq=23 ttl=255 time=4.300 ms
+1408 bytes from 10.184.0.13: icmp_seq=24 ttl=255 time=6.738 ms
+1408 bytes from 10.184.0.13: icmp_seq=25 ttl=255 time=4.393 ms
+1408 bytes from 10.184.0.13: icmp_seq=26 ttl=255 time=7.857 ms
+1408 bytes from 10.184.0.13: icmp_seq=27 ttl=255 time=3.675 ms
+1408 bytes from 10.184.0.13: icmp_seq=28 ttl=255 time=73.435 ms
+1408 bytes from 10.184.0.13: icmp_seq=29 ttl=255 time=129.439 ms
+
+--- 10.184.0.13 ping statistics ---
+30 packets transmitted, 30 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 3.137/23.956/208.428/44.856 ms

@@ -1,0 +1,2 @@
+ifconfig en0 | grep "inet "
+	inet 10.184.20.203 netmask 0xffffe000 broadcast 10.184.31.255

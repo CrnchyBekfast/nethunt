@@ -1,0 +1,55 @@
+PING www.iitd.ac.in (10.10.211.212): 56 data bytes
+64 bytes from 10.10.211.212: icmp_seq=0 ttl=62 time=2.837 ms
+64 bytes from 10.10.211.212: icmp_seq=1 ttl=62 time=2.741 ms
+64 bytes from 10.10.211.212: icmp_seq=2 ttl=62 time=2.150 ms
+64 bytes from 10.10.211.212: icmp_seq=3 ttl=62 time=6.215 ms
+64 bytes from 10.10.211.212: icmp_seq=4 ttl=62 time=6.182 ms
+64 bytes from 10.10.211.212: icmp_seq=5 ttl=62 time=2.059 ms
+64 bytes from 10.10.211.212: icmp_seq=6 ttl=62 time=45.496 ms
+64 bytes from 10.10.211.212: icmp_seq=7 ttl=62 time=22.895 ms
+64 bytes from 10.10.211.212: icmp_seq=8 ttl=62 time=68.650 ms
+64 bytes from 10.10.211.212: icmp_seq=9 ttl=62 time=2.867 ms
+64 bytes from 10.10.211.212: icmp_seq=10 ttl=62 time=2.274 ms
+64 bytes from 10.10.211.212: icmp_seq=11 ttl=62 time=6.385 ms
+64 bytes from 10.10.211.212: icmp_seq=12 ttl=62 time=4.626 ms
+64 bytes from 10.10.211.212: icmp_seq=13 ttl=62 time=2.651 ms
+64 bytes from 10.10.211.212: icmp_seq=14 ttl=62 time=6.302 ms
+64 bytes from 10.10.211.212: icmp_seq=15 ttl=62 time=5.997 ms
+64 bytes from 10.10.211.212: icmp_seq=16 ttl=62 time=2.111 ms
+64 bytes from 10.10.211.212: icmp_seq=17 ttl=62 time=2.231 ms
+64 bytes from 10.10.211.212: icmp_seq=18 ttl=62 time=2.579 ms
+64 bytes from 10.10.211.212: icmp_seq=19 ttl=62 time=2.119 ms
+64 bytes from 10.10.211.212: icmp_seq=20 ttl=62 time=12.702 ms
+64 bytes from 10.10.211.212: icmp_seq=21 ttl=62 time=55.879 ms
+64 bytes from 10.10.211.212: icmp_seq=22 ttl=62 time=97.373 ms
+64 bytes from 10.10.211.212: icmp_seq=23 ttl=62 time=6.010 ms
+64 bytes from 10.10.211.212: icmp_seq=24 ttl=62 time=2.555 ms
+64 bytes from 10.10.211.212: icmp_seq=25 ttl=62 time=6.378 ms
+64 bytes from 10.10.211.212: icmp_seq=26 ttl=62 time=3.439 ms
+64 bytes from 10.10.211.212: icmp_seq=27 ttl=62 time=6.933 ms
+64 bytes from 10.10.211.212: icmp_seq=28 ttl=62 time=5.998 ms
+64 bytes from 10.10.211.212: icmp_seq=29 ttl=62 time=7.586 ms
+64 bytes from 10.10.211.212: icmp_seq=30 ttl=62 time=6.486 ms
+64 bytes from 10.10.211.212: icmp_seq=31 ttl=62 time=6.003 ms
+64 bytes from 10.10.211.212: icmp_seq=32 ttl=62 time=5.829 ms
+64 bytes from 10.10.211.212: icmp_seq=33 ttl=62 time=29.492 ms
+64 bytes from 10.10.211.212: icmp_seq=34 ttl=62 time=92.811 ms
+64 bytes from 10.10.211.212: icmp_seq=35 ttl=62 time=2.135 ms
+64 bytes from 10.10.211.212: icmp_seq=36 ttl=62 time=2.203 ms
+64 bytes from 10.10.211.212: icmp_seq=37 ttl=62 time=6.568 ms
+64 bytes from 10.10.211.212: icmp_seq=38 ttl=62 time=2.050 ms
+64 bytes from 10.10.211.212: icmp_seq=39 ttl=62 time=8.009 ms
+64 bytes from 10.10.211.212: icmp_seq=40 ttl=62 time=3.655 ms
+64 bytes from 10.10.211.212: icmp_seq=41 ttl=62 time=3.435 ms
+64 bytes from 10.10.211.212: icmp_seq=42 ttl=62 time=2.792 ms
+64 bytes from 10.10.211.212: icmp_seq=43 ttl=62 time=2.709 ms
+64 bytes from 10.10.211.212: icmp_seq=44 ttl=62 time=2.366 ms
+64 bytes from 10.10.211.212: icmp_seq=45 ttl=62 time=2.682 ms
+64 bytes from 10.10.211.212: icmp_seq=46 ttl=62 time=4.727 ms
+64 bytes from 10.10.211.212: icmp_seq=47 ttl=62 time=10.250 ms
+64 bytes from 10.10.211.212: icmp_seq=48 ttl=62 time=47.316 ms
+64 bytes from 10.10.211.212: icmp_seq=49 ttl=62 time=97.403 ms
+
+--- www.iitd.ac.in ping statistics ---
+50 packets transmitted, 50 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 2.050/14.863/97.403/24.967 ms

@@ -1,0 +1,845 @@
+(base) amarsinha@Amars-Laptop ~ % nslookup home.iitd.ac.in
+Server:		2001:df4:e000:26::202
+Address:	2001:df4:e000:26::202#53
+
+Non-authoritative answer:
+Name:	home.iitd.ac.in
+Address: 10.10.211.212
+
+(base) amarsinha@Amars-Laptop ~ % traceroute -n home.iitd.ac.in > /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_iitdacin.txt cat /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_iitdacin.txt
+Version 1.4a12+Darwin
+Usage: traceroute [-adDeFInrSvx] [-A as_server] [-f first_ttl] [-g gateway] [-i iface]
+	[-M first_ttl] [-m max_ttl] [-p port] [-P proto] [-q nqueries] [-s src_addr]
+	[-t tos] [-w waittime] [-z pausemsecs] host [packetlen]
+(base) amarsinha@Amars-Laptop ~ % traceroute -n home.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_home.txt"
+traceroute to home.iitd.ac.in (10.10.211.212), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_home.txt"
+ 1  10.152.224.3  68.059 ms  52.233 ms  181.259 ms
+ 2  10.254.151.9  43.096 ms
+    10.254.151.13  39.254 ms  32.424 ms
+ 3  10.254.236.22  39.330 ms
+    10.254.236.2  39.085 ms
+    10.254.236.26  19.832 ms
+ 4  * * *
+ 5  * * *
+ 6  * * *
+ 7  * * *
+ 8  * * *
+ 9  * * *
+10  * * *
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  *%                                                                          (base) amarsinha@Amars-Laptop ~ % traceroute -n cse.iitd.ac.in /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_cseiitdacin.txt
+traceroute: "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_cseiitdacin.txt" bad value for packet length 
+(base) amarsinha@Amars-Laptop ~ % traceroute -n home.iitd.ac.in > "/Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_cseiitdacin.txt"
+zsh: no such file or directory: /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_cseiitdacin.txt
+(base) amarsinha@Amars-Laptop ~ % traceroute -n home.iitd.ac.in > /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_cseiitdacin.txt
+traceroute to home.iitd.ac.in (10.10.211.212), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % cat /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_cseiitdacin.txt 
+ 1  10.152.224.3  8.038 ms  50.509 ms  50.556 ms
+ 2  10.254.151.9  5.837 ms
+    10.254.151.13  7.941 ms  6.535 ms
+ 3  10.254.236.2  6.811 ms
+    10.254.236.22  6.770 ms
+    10.254.236.6  6.721 ms
+ 4  * * *
+ 5  * * *
+ 6  * * *
+ 7  * * *
+ 8  * * *
+ 9  * * *
+10  * * *
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * *%                                                                                                                                             (base) amarsinha@Amars-Laptop ~ % traceroute -n library.iitd.ac.in /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_libraryiitdacin.txt
+traceroute: "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_libraryiitdacin.txt" bad value for packet length 
+(base) amarsinha@Amars-Laptop ~ % traceroute -n library.iitd.ac.in > /Users/amarsinha/Desktop/Sem\ 5/COL334/Assignments/1/A2.1/evidence/traceroute_libraryiitdacin.txt
+traceroute to library.iitd.ac.in (10.17.8.92), 64 hops max, 40 byte packets
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute: sendto: Can't assign requested address
+traceroute -n cse.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_cse.txttraceroute: sendto: Can't assign requested address
+^R
+traceroute -n cse.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1                           
+^C
+(base) amarsinha@Amars-Laptop ~ % traceroute -n cse.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_cse.txt"
+traceroute to cse.iitd.ac.in (10.208.20.2), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ %  
+(base) amarsinha@Amars-Laptop ~ % 
+(base) amarsinha@Amars-Laptop ~ % traceroute -n cse.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_cse.txt"
+
+traceroute to cse.iitd.ac.in (10.208.20.2), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % traceroute -n moodle.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_moodle.txt"
+traceroute to moodle.iitd.ac.in (10.10.17.1), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_moodle.txt"
+
+ 1  10.184.0.13  3.653 ms  2.636 ms  2.322 ms
+ 2  10.254.236.26  2.459 ms  2.795 ms  2.681 ms
+ 3  10.10.17.1  2.534 ms  1.885 ms  1.724 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n library.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_library.txt"
+traceroute to library.iitd.ac.in (10.17.8.92), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_library.txt"
+
+ 1  10.184.0.13  3.395 ms  3.471 ms  3.257 ms
+ 2  10.254.236.26  7.098 ms  2.990 ms  2.674 ms
+ 3  * * *
+ 4  * * *
+ 5  * * *
+ 6  * * *
+ 7  * * *
+ 8  * * *
+ 9  * * *
+10  * * *
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  *%                                                                                                                                               (base) amarsinha@Amars-Laptop ~ % traceroute -n webmail.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_webmail.txt"
+traceroute to webmail.iitd.ac.in (10.10.125.176), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_webmail.txt"
+
+ 1  10.184.0.13  4.031 ms  3.460 ms  2.969 ms
+ 2  10.254.236.6  3.371 ms
+    10.254.236.26  2.752 ms  3.145 ms
+ 3  * * *
+ 4  * * *
+ 5  * * *
+ 6  * * *
+ 7  * * *
+ 8  * * *
+ 9  * * *
+10  * * *
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * *%                                                                                                                                             (base) amarsinha@Amars-Laptop ~ % traceroute -n home.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_home.txt"
+
+traceroute to home.iitd.ac.in (10.10.211.212), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % nslookup cse.iitd.ac.in
+Server:		2001:df4:e000:26::202
+Address:	2001:df4:e000:26::202#53
+
+Non-authoritative answer:
+Name:	cse.iitd.ac.in
+Address: 10.208.20.2
+
+(base) amarsinha@Amars-Laptop ~ % nslookup homecse.iitd.ac.in
+Server:		2001:df4:e000:26::202
+Address:	2001:df4:e000:26::202#53
+
+Non-authoritative answer:
+Name:	homecse.iitd.ac.in
+Address: 10.7.10.101
+
+(base) amarsinha@Amars-Laptop ~ % traceroute -n homecse.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_homecse.txt"
+traceroute to homecse.iitd.ac.in (10.7.10.101), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_homecse.txt"
+
+ 1  10.184.0.13  9.459 ms  4.269 ms  3.763 ms
+ 2  10.254.236.6  3.668 ms  3.680 ms  12.948 ms
+ 3  10.7.10.101  4.576 ms  3.675 ms  3.323 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n ee.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_ee.txt"
+traceroute to ee.iitd.ac.in (10.10.211.211), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_ee.txt"
+
+ 1  10.184.0.13  3.335 ms  3.194 ms  3.161 ms
+ 2  10.254.236.6  2.791 ms
+    10.254.236.26  2.646 ms
+    10.254.236.6  2.770 ms
+ 3  10.10.211.211  2.406 ms  1.853 ms  2.554 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n physics.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_physics.txt"
+traceroute to physics.iitd.ac.in (10.10.211.211), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_physics.txt"
+
+ 1  10.184.0.13  3.325 ms  2.882 ms  2.592 ms
+ 2  10.254.236.26  2.778 ms
+    10.254.236.6  2.668 ms  2.625 ms
+ 3  10.10.211.211  2.519 ms  2.018 ms  2.011 ms
+(base) amarsinha@Amars-Laptop ~ % nslookup ee.iitd.ac.in
+Server:		2001:df4:e000:26::202
+Address:	2001:df4:e000:26::202#53
+
+Non-authoritative answer:
+Name:	ee.iitd.ac.in
+Address: 10.10.211.211
+
+(base) amarsinha@Amars-Laptop ~ % nslookup physics.iitd.ac.in
+Server:		2001:df4:e000:26::202
+Address:	2001:df4:e000:26::202#53
+
+Non-authoritative answer:
+Name:	physics.iitd.ac.in
+Address: 10.10.211.211
+
+(base) amarsinha@Amars-Laptop ~ % traceroute -n dms.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_dms.txt"
+traceroute to dms.iitd.ac.in (10.10.17.2), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_dms.txt"
+
+ 1  10.184.0.13  3.974 ms  2.650 ms  2.554 ms
+ 2  10.254.236.26  2.528 ms  2.764 ms
+    10.254.236.6  2.050 ms
+ 3  10.10.17.2  2.018 ms  2.070 ms  1.989 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n web.iitd.ac.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_web.txt"
+traceroute to web.iitd.ac.in (10.10.12.250), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % cat  "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_web.txt"
+
+ 1  10.184.0.13  6.714 ms  2.504 ms  3.057 ms
+ 2  10.254.236.26  3.523 ms  2.367 ms  2.487 ms
+ 3  * * *
+ 4  * * *
+ 5  * * *
+ 6  * * *
+ 7  * * *
+ 8  * * *
+ 9  * * *
+10  * * *
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+(base) amarsinha@Amars-Laptop ~ % traceroute -n m.root-servers.net > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_mroot.txt"
+traceroute to m.root-servers.net (202.12.27.33), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_mroot.txt"
+
+ 1  10.184.0.13  2.918 ms  2.501 ms  2.343 ms
+ 2  10.255.109.100  2.439 ms  3.129 ms  2.650 ms
+ 3  10.255.107.3  3.237 ms  3.085 ms  3.736 ms
+ 4  10.119.233.65  3.224 ms  3.012 ms  6.516 ms
+ 5  10.1.207.69  41.083 ms  42.358 ms  41.341 ms
+ 6  10.1.200.137  44.974 ms  41.673 ms  40.684 ms
+ 7  10.255.238.254  42.091 ms
+    10.255.237.94  44.805 ms  41.998 ms
+ 8  180.149.48.18  43.998 ms  39.852 ms  40.160 ms
+ 9  * * *
+10  * 180.149.48.29  240.722 ms  183.643 ms
+11  180.149.48.32  183.821 ms *  182.598 ms
+12  * 62.40.124.62  181.957 ms *
+13  193.51.177.32  187.317 ms
+    62.40.124.62  203.179 ms
+    193.51.180.166  189.869 ms
+14  193.51.177.32  192.004 ms
+    193.55.204.193  198.911 ms
+    193.51.180.166  188.381 ms
+15  * * 193.55.204.193  187.067 ms
+16  * * *
+17  213.200.76.38  177.881 ms !X *  177.363 ms !X
+(base) amarsinha@Amars-Laptop ~ % whois 193.51.177.32 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_mroot_hop13.txt"
+cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_mroot_hop13.txt"
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.ripe.net
+
+inetnum:      193.0.0.0 - 193.255.255.255
+organisation: RIPE NCC
+status:       ALLOCATED
+
+whois:        whois.ripe.net
+
+changed:      1993-05
+source:       IANA
+
+# whois.ripe.net
+
+inetnum:        193.51.177.0 - 193.51.177.255
+netname:        FR-GIP-RENATER
+descr:          GIP RENATER
+remarks:        **** BEGIN INFORMATION FROM OLD OBJECT ****
+remarks:        netname:        FR-RENATER
+remarks:        descr:          French education and research network
+remarks:        **** END INFORMATION FROM OLD OBJECT ****
+country:        FR
+admin-c:        GPRT313-RIPE
+tech-c:         GPRT313-RIPE
+status:         ASSIGNED PA
+mnt-by:         RENATER-MNT
+remarks:        changed:        rensvp@renater.fr 19991207
+remarks:        changed:        rensvp@renater.fr 20230822
+created:        1970-01-01T00:00:00Z
+last-modified:  2023-08-24T07:19:36Z
+source:         RIPE
+
+role:           GIP-RENATER
+address:        FRANCE
+nic-hdl:        GPRT313-RIPE
+mnt-by:         RENATER-MNT
+remarks:        changed: rensvp@renater.fr 20240625
+created:        2023-03-27T11:24:04Z
+last-modified:  2024-06-25T13:42:51Z
+source:         RIPE # Filtered
+
+% Information related to '193.48.0.0/14AS2200'
+
+route:          193.48.0.0/14
+descr:          RENATER
+origin:         AS2200
+mnt-by:         RENATER-MNT
+remarks:        changed:        RenSVP@Renater.fr 19991207
+created:        1970-01-01T00:00:00Z
+last-modified:  2015-08-07T13:36:14Z
+source:         RIPE
+
+% This query was served by the RIPE Database Query Service version 1.123 (ABERDEEN)
+
+
+(base) amarsinha@Amars-Laptop ~ % whois 180.149.48.18 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_mroot_hop8.txt"
+cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_mroot_hop8.txt"
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.apnic.net
+
+inetnum:      180.0.0.0 - 180.255.255.255
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2009-04
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '180.149.48.0 - 180.149.48.255'
+
+% Abuse contact for '180.149.48.0 - 180.149.48.255' is 'abuseteam@nkn.in'
+
+inetnum:        180.149.48.0 - 180.149.48.255
+netname:        RSMANI-NKN-IN
+descr:          NKN South Universities
+country:        IN
+admin-c:        NKNn1-AP
+tech-c:         NKNn1-AP
+status:         ALLOCATED NON-PORTABLE
+mnt-by:         MAINT-RSMANI-NKN-IN
+last-modified:  2010-08-31T07:18:16Z
+source:         APNIC
+
+role:           NATIONAL KNOWLEDGE NETWORK  - network administrato
+address:        C/0 NIC, A-BLOCK, CGO COMPLEX, LODHI ROAD, NEW DELHI-110003
+country:        IN
+phone:          +91-11-24305397
+e-mail:         rsm@nic.in
+admin-c:        NKNn1-AP
+tech-c:         NKNn1-AP
+nic-hdl:        NKNn1-AP
+mnt-by:         MAINT-RSMANI-NKN-IN
+last-modified:  2009-09-02T01:43:21Z
+source:         APNIC
+
+% Information related to '180.149.48.0/24AS55824'
+
+route:          180.149.48.0/24
+descr:          NATIONAL KNOWLEDGE NETWORK PUBLIC SEGMENT
+origin:         AS55824
+country:        IN
+mnt-lower:      MAINT-RSMANI-NKN-IN
+mnt-routes:     MAINT-RSMANI-NKN-IN
+mnt-by:         MAINT-RSMANI-NKN-IN
+last-modified:  2011-09-27T07:47:50Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+
+(base) amarsinha@Amars-Laptop ~ % traceroute -n www.google.com > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_google.txt"
+traceroute: Warning: www.google.com has multiple addresses; using 142.251.152.119
+traceroute to www.google.com (142.251.152.119), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat  "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_google.txt"
+
+ 1  10.184.0.13  2.949 ms  2.969 ms  2.697 ms
+ 2  10.255.109.100  2.784 ms  3.211 ms  8.908 ms
+ 3  10.255.107.3  3.746 ms  3.704 ms  3.225 ms
+ 4  10.119.233.65  3.193 ms  3.550 ms  3.981 ms
+ 5  10.1.207.69  43.396 ms  45.442 ms  42.957 ms
+ 6  10.1.200.137  54.014 ms  41.182 ms  40.201 ms
+ 7  10.255.237.94  41.677 ms
+    10.255.238.254  40.618 ms
+    10.255.238.122  41.368 ms
+ 8  10.152.7.214  42.130 ms  41.184 ms  42.218 ms
+ 9  72.14.204.62  44.442 ms
+    142.251.152.119  42.769 ms  41.545 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n 8.8.8.8 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_8888_comparison.txt"
+traceroute to 8.8.8.8 (8.8.8.8), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_8888_comparison.txt"
+
+ 1  10.184.0.13  3.550 ms  2.648 ms  15.106 ms
+ 2  10.255.109.100  2.808 ms  3.088 ms  3.913 ms
+ 3  10.255.107.3  3.427 ms  4.059 ms  3.359 ms
+ 4  10.119.233.65  3.549 ms  5.293 ms  3.214 ms
+ 5  10.1.207.69  42.137 ms  42.676 ms  43.426 ms
+ 6  10.1.200.137  42.448 ms  41.433 ms  40.629 ms
+ 7  10.255.238.122  39.518 ms
+    10.255.238.254  44.002 ms
+    10.255.238.122  39.926 ms
+ 8  10.152.7.214  42.258 ms  41.914 ms  41.404 ms
+ 9  * * *
+10  * * *
+11  8.8.8.8  41.645 ms  41.540 ms  45.265 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n www.airtel.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_airtel.txt"
+traceroute: Warning: www.airtel.in has multiple addresses; using 23.58.144.7
+traceroute to a1806.dscr.akamai.net (23.58.144.7), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_airtel.txt"
+ 1  10.184.0.13  3.992 ms  2.717 ms  2.551 ms
+ 2  10.255.109.100  2.556 ms  4.991 ms  4.325 ms
+ 3  10.255.107.3  2.849 ms  2.892 ms  3.377 ms
+ 4  10.119.233.65  16.516 ms  2.961 ms  3.181 ms
+ 5  * * *
+ 6  10.119.234.162  17.298 ms  9.666 ms  5.321 ms
+ 7  59.144.234.93  6.667 ms  5.911 ms  5.576 ms
+ 8  * 116.119.42.27  84.007 ms
+    116.119.121.129  86.183 ms
+ 9  * * *
+10  23.54.79.25  94.558 ms
+    23.54.79.23  84.662 ms  88.519 ms
+11  23.54.79.8  98.842 ms
+    23.54.79.14  70.174 ms
+    23.54.79.17  78.810 ms
+12  23.54.79.41  75.759 ms
+    23.54.79.43  100.497 ms
+    23.54.79.41  76.081 ms
+13  23.54.79.67  78.188 ms  88.944 ms  78.036 ms
+14  23.58.144.7  91.706 ms  74.224 ms  91.127 ms
+(base) amarsinha@Amars-Laptop ~ % whois 59.144.234.93 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_airtel_hop7.txt"
+cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_airtel_hop7.txt"
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.apnic.net
+
+inetnum:      59.0.0.0 - 59.255.255.255
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2004-04
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '59.144.224.0 - 59.144.239.255'
+
+% Abuse contact for '59.144.224.0 - 59.144.239.255' is 'ip.misuse@airtel.com'
+
+inetnum:        59.144.224.0 - 59.144.239.255
+netname:        BHARTI-IN
+descr:          Infrastructer
+descr:          DSL UP West Circle
+descr:          Bharti Infotel Ltd.
+descr:          234 , Okhla Phase III
+descr:          New Delhi
+descr:          India
+country:        IN
+admin-c:        NA40-AP
+tech-c:         NA40-AP
+abuse-c:        AB913-AP
+status:         ALLOCATED NON-PORTABLE
+mnt-by:         MAINT-IN-BBIL
+mnt-irt:        IRT-BHARTI-IN
+last-modified:  2021-01-24T23:22:22Z
+source:         APNIC
+
+irt:            IRT-BHARTI-IN
+address:        Bharti Airtel Ltd.
+address:        ISP Division - Transport Network Group
+address:        234 , Okhla Industrial Estate,
+address:        Phase III, New Delhi-110020, INDIA
+e-mail:         ip.misuse@airtel.com
+abuse-mailbox:  ip.misuse@airtel.com
+admin-c:        NA40-AP
+tech-c:         NA40-AP
+auth:           # Filtered
+remarks:        ip.misuse@airtel.com
+remarks:        ip.misuse@airtel.com is invalid
+mnt-by:         MAINT-IN-BBIL
+last-modified:  2025-11-18T00:26:19Z
+source:         APNIC
+
+role:           ABUSE BHARTIIN
+country:        ZZ
+address:        Bharti Airtel Ltd.
+address:        ISP Division - Transport Network Group
+address:        234 , Okhla Industrial Estate,
+address:        Phase III, New Delhi-110020, INDIA
+phone:          +000000000
+e-mail:         ip.misuse@airtel.com
+admin-c:        NA40-AP
+tech-c:         NA40-AP
+nic-hdl:        AB913-AP
+remarks:        Generated from irt object IRT-BHARTI-IN
+remarks:        ip.misuse@airtel.com is invalid
+abuse-mailbox:  ip.misuse@airtel.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2025-09-04T17:25:50Z
+source:         APNIC
+
+person:         Network Administrator
+nic-hdl:        NA40-AP
+e-mail:         ilp.prov@airtel.com
+address:        Bharti Airtel Ltd.
+address:        ISP Division - Transport Network Group
+address:        Plot no.16 , Udyog Vihar , Phase -IV , Gurgaon - 122015 , Haryana , INDIA
+address:        Phase III, New Delhi-110020, INDIA
+phone:          +91-0124 4282528
+fax-no:         +91-124-4244017
+country:        IN
+mnt-by:         MAINT-IN-BBIL
+last-modified:  2026-04-27T23:42:43Z
+source:         APNIC
+
+% Information related to '59.144.234.0/24AS9498'
+
+route:          59.144.234.0/24
+descr:          BHARTI-IN
+descr:          Bharti Airtel Limited
+descr:          Class A ISP in INDIA .
+descr:          234 , OKHLA PHASE III ,
+descr:          NEW DELHI
+descr:          INDIA
+country:        IN
+origin:         AS9498
+mnt-by:         MAINT-IN-BBIL
+last-modified:  2008-09-04T07:55:03Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+
+(base) amarsinha@Amars-Laptop ~ % whois 23.58.144.7 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_airtel_hop14.txt"
+cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_airtel_hop14.txt"
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.arin.net
+
+inetnum:      23.0.0.0 - 23.255.255.255
+organisation: ARIN
+status:       ALLOCATED
+
+whois:        whois.arin.net
+
+changed:      2010-11
+source:       IANA
+
+# whois.arin.net
+
+NetRange:       23.32.0.0 - 23.67.255.255
+CIDR:           23.32.0.0/11, 23.64.0.0/14
+NetName:        AKAMAI
+NetHandle:      NET-23-32-0-0-1
+Parent:         NET23 (NET-23-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   Akamai Technologies, Inc. (AKAMAI)
+RegDate:        2011-05-16
+Updated:        2012-03-02
+Ref:            https://rdap.arin.net/registry/ip/23.32.0.0
+
+
+
+OrgName:        Akamai Technologies, Inc.
+OrgId:          AKAMAI
+Address:        145 Broadway
+City:           Cambridge
+StateProv:      MA
+PostalCode:     02142
+Country:        US
+RegDate:        1999-01-21
+Updated:        2023-10-24
+Ref:            https://rdap.arin.net/registry/entity/AKAMAI
+
+
+OrgTechHandle: IPADM11-ARIN
+OrgTechName:   ipadmin
+OrgTechPhone:  +1-617-444-0017 
+OrgTechEmail:  ip-admin@akamai.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/IPADM11-ARIN
+
+OrgAbuseHandle: NUS-ARIN
+OrgAbuseName:   NOC United States
+OrgAbusePhone:  +1-617-444-2535 
+OrgAbuseEmail:  abuse@akamai.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/NUS-ARIN
+
+OrgTechHandle: SJS98-ARIN
+OrgTechName:   Schecter, Steven Jay
+OrgTechPhone:  +1-617-274-7134 
+OrgTechEmail:  ip-admin@akamai.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/SJS98-ARIN
+
+
+(base) amarsinha@Amars-Laptop ~ % traceroute -n www.bsnl.co.in > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_bsnl.txt"
+traceroute to bsnl.co.in (218.248.240.69), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % whois 117.236.114.34 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_bsnl_hop7.txt"
+cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/whois_bsnl_hop7.txt"
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.apnic.net
+
+inetnum:      117.0.0.0 - 117.255.255.255
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2007-01
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '117.236.64.0 - 117.236.127.255'
+
+% Abuse contact for '117.236.64.0 - 117.236.127.255' is 'abuse1@bsnl.co.in'
+
+inetnum:        117.236.64.0 - 117.236.127.255
+netname:        BSNL-GSM-NorthZone
+descr:          BSNL GSM North Zone, O/o Sr GM (CMTS), NC, Chandigarh
+country:        IN
+admin-c:        JS2127-AP
+tech-c:         RV131-AP
+abuse-c:        AB1061-AP
+status:         ALLOCATED NON-PORTABLE
+mnt-by:         MAINT-IN-PER-DOT
+mnt-irt:        IRT-BSNL-IN
+last-modified:  2021-07-15T07:17:37Z
+source:         APNIC
+
+irt:            IRT-BSNL-IN
+address:        Internet Cell
+address:        Bharat Sanchar Nigam Limited.
+address:        8th Floor,148-B Statesman House
+address:        Barakhamba Road, New Delhi - 110 001
+e-mail:         abuse1@bsnl.co.in
+abuse-mailbox:  abuse1@bsnl.co.in
+admin-c:        NC83-AP
+tech-c:         CGMD1-AP
+auth:           # Filtered
+remarks:        abuse1@bsnl.co.in was validated on 2026-02-09
+mnt-by:         MAINT-IN-DOT
+last-modified:  2026-02-09T05:43:59Z
+source:         APNIC
+
+role:           ABUSE BSNLIN
+country:        ZZ
+address:        Internet Cell
+address:        Bharat Sanchar Nigam Limited.
+address:        8th Floor,148-B Statesman House
+address:        Barakhamba Road, New Delhi - 110 001
+phone:          +000000000
+e-mail:         abuse1@bsnl.co.in
+admin-c:        NC83-AP
+tech-c:         CGMD1-AP
+nic-hdl:        AB1061-AP
+remarks:        Generated from irt object IRT-BSNL-IN
+remarks:        abuse1@bsnl.co.in was validated on 2026-02-09
+abuse-mailbox:  abuse1@bsnl.co.in
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-02-09T05:44:44Z
+source:         APNIC
+
+person:         Jitender Setia
+address:        Addl GM (P&A), O/o Sr GM (CMTS), NC, Chandigarh
+country:        IN
+phone:          +91-172-2271033
+fax-no:         +91-172-2271033
+e-mail:         dgmdevnc@gmail.com
+nic-hdl:        JS2127-AP
+mnt-by:         MAINT-IN-PER-DOT
+last-modified:  2012-12-10T09:50:52Z
+source:         APNIC
+
+person:         Rajiv Verma
+address:        SDE (IN-Opn-III), O/o Sr GM (CMTS), NC, Chandigarh
+country:        IN
+phone:          +91-172-2271033
+fax-no:         +91-172-2271033
+e-mail:         rajiv6789@gmail.com
+nic-hdl:        RV131-AP
+mnt-by:         MAINT-IN-PER-DOT
+last-modified:  2012-12-10T09:51:08Z
+source:         APNIC
+
+% Information related to '117.236.114.0/24AS9829'
+
+route:          117.236.114.0/24
+origin:         AS9829
+descr:          Bharat Sanchar Nigam Ltd
+                Bharat Sanchar Nigam Limited
+                Bharat Sanchar Bhawan, Harish Chandra Mathur Lane, Janpath
+                India
+mnt-by:         MAINT-IN-DOT
+last-modified:  2026-02-24T12:55:06Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+
+(base) amarsinha@Amars-Laptop ~ % traceroute -n piazza.com > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_piazza.txt"
+traceroute: Warning: piazza.com has multiple addresses; using 52.54.15.199
+traceroute to piazza.com (52.54.15.199), 64 hops max, 40 byte packets
+^C
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_piazza.txt"
+
+ 1  10.184.0.13  4.567 ms  3.118 ms  2.549 ms
+ 2  10.255.109.100  2.652 ms  2.532 ms  2.520 ms
+ 3  10.255.107.3  3.193 ms  2.850 ms  2.965 ms
+ 4  10.119.233.65  3.903 ms  3.124 ms  3.434 ms
+ 5  * * *
+ 6  10.119.234.162  33.090 ms  7.132 ms  5.465 ms
+ 7  59.144.234.93  6.254 ms  5.677 ms  5.486 ms
+ 8  * 116.119.112.98  249.532 ms
+    116.119.44.136  245.964 ms
+ 9  * * *
+10  * * *
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * * *
+22  * *%                                                                                                                  (base) amarsinha@Amars-Laptop ~ % traceroute -n discord.com > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_discord.txt"
+traceroute: Warning: discord.com has multiple addresses; using 162.159.135.232
+traceroute to discord.com (162.159.135.232), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_discord.txt"
+
+ 1  10.184.0.13  3.552 ms  2.703 ms  2.646 ms
+ 2  10.255.109.100  2.730 ms  2.816 ms  2.585 ms
+ 3  10.255.107.3  2.958 ms  4.234 ms  2.855 ms
+ 4  10.119.233.65  3.183 ms  3.354 ms  4.546 ms
+ 5  * * *
+ 6  10.119.234.162  21.262 ms  5.312 ms  13.356 ms
+ 7  136.232.148.177  9.815 ms  8.575 ms  7.517 ms
+ 8  * * *
+ 9  * * *
+10  * * *
+11  * * *
+12  * 162.158.226.122  44.126 ms  43.192 ms
+13  162.158.226.91  42.163 ms
+    162.158.226.21  46.938 ms  43.677 ms
+14  162.159.135.232  41.534 ms  43.617 ms  44.417 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n diep.io > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_diepio.txt"
+traceroute: Warning: diep.io has multiple addresses; using 172.67.213.25
+traceroute to diep.io (172.67.213.25), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_diepio.txt"
+ 1  10.184.0.13  7.412 ms  3.306 ms  2.441 ms
+ 2  10.255.109.100  6.038 ms  5.624 ms *
+ 3  10.255.107.3  5.163 ms  4.492 ms  3.368 ms
+ 4  10.119.233.65  3.254 ms  3.392 ms  4.138 ms
+ 5  * * *
+ 6  10.119.234.162  10.750 ms  5.427 ms  5.823 ms
+ 7  59.144.234.93  6.348 ms  5.486 ms  5.373 ms
+ 8  * * *
+ 9  162.158.160.112  83.971 ms  106.241 ms  79.361 ms
+10  172.69.117.39  86.946 ms  75.162 ms  79.091 ms
+11  172.69.117.67  79.082 ms
+    172.69.117.93  81.209 ms
+    172.69.117.87  73.025 ms
+12  172.67.213.25  79.917 ms  72.612 ms  80.455 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n 10.184.0.13 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_gateway.txt"
+traceroute to 10.184.0.13 (10.184.0.13), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_gateway.txt"
+ 1  10.184.0.13  9.659 ms  2.700 ms  2.659 ms
+(base) amarsinha@Amars-Laptop ~ % traceroute -n 10.7.172.202 > "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_dns1.txt"
+traceroute to 10.7.172.202 (10.7.172.202), 64 hops max, 40 byte packets
+(base) amarsinha@Amars-Laptop ~ % cat "/Users/amarsinha/Desktop/Sem 5/COL334/Assignments/1/A2.1/evidence/traceroute_dns1.txt"
+
+ 1  10.152.224.3  45.071 ms  49.029 ms  50.292 ms
+ 2  10.254.151.13  11.576 ms
+    10.254.151.9  4.789 ms  6.211 ms
+ 3  10.254.236.6  7.325 ms
+    10.254.236.26  6.508 ms
+    10.254.236.22  4.941 ms
+ 4  10.7.172.202  5.113 ms  4.731 ms  4.061 ms
+(base) amarsinha@Amars-Laptop ~ % 

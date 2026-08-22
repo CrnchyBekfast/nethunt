@@ -1,0 +1,58 @@
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.ripe.net
+
+inetnum:      193.0.0.0 - 193.255.255.255
+organisation: RIPE NCC
+status:       ALLOCATED
+
+whois:        whois.ripe.net
+
+changed:      1993-05
+source:       IANA
+
+# whois.ripe.net
+
+inetnum:        193.51.177.0 - 193.51.177.255
+netname:        FR-GIP-RENATER
+descr:          GIP RENATER
+remarks:        **** BEGIN INFORMATION FROM OLD OBJECT ****
+remarks:        netname:        FR-RENATER
+remarks:        descr:          French education and research network
+remarks:        **** END INFORMATION FROM OLD OBJECT ****
+country:        FR
+admin-c:        GPRT313-RIPE
+tech-c:         GPRT313-RIPE
+status:         ASSIGNED PA
+mnt-by:         RENATER-MNT
+remarks:        changed:        rensvp@renater.fr 19991207
+remarks:        changed:        rensvp@renater.fr 20230822
+created:        1970-01-01T00:00:00Z
+last-modified:  2023-08-24T07:19:36Z
+source:         RIPE
+
+role:           GIP-RENATER
+address:        FRANCE
+nic-hdl:        GPRT313-RIPE
+mnt-by:         RENATER-MNT
+remarks:        changed: rensvp@renater.fr 20240625
+created:        2023-03-27T11:24:04Z
+last-modified:  2024-06-25T13:42:51Z
+source:         RIPE # Filtered
+
+% Information related to '193.48.0.0/14AS2200'
+
+route:          193.48.0.0/14
+descr:          RENATER
+origin:         AS2200
+mnt-by:         RENATER-MNT
+remarks:        changed:        RenSVP@Renater.fr 19991207
+created:        1970-01-01T00:00:00Z
+last-modified:  2015-08-07T13:36:14Z
+source:         RIPE
+
+% This query was served by the RIPE Database Query Service version 1.123 (ABERDEEN)
+
+

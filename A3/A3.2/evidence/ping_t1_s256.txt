@@ -1,0 +1,35 @@
+PING 10.184.0.13 (10.184.0.13): 256 data bytes
+264 bytes from 10.184.0.13: icmp_seq=0 ttl=255 time=3.689 ms
+264 bytes from 10.184.0.13: icmp_seq=1 ttl=255 time=3.271 ms
+264 bytes from 10.184.0.13: icmp_seq=2 ttl=255 time=6.622 ms
+264 bytes from 10.184.0.13: icmp_seq=3 ttl=255 time=63.374 ms
+264 bytes from 10.184.0.13: icmp_seq=4 ttl=255 time=106.330 ms
+264 bytes from 10.184.0.13: icmp_seq=5 ttl=255 time=4.422 ms
+264 bytes from 10.184.0.13: icmp_seq=6 ttl=255 time=2.937 ms
+264 bytes from 10.184.0.13: icmp_seq=7 ttl=255 time=3.198 ms
+264 bytes from 10.184.0.13: icmp_seq=8 ttl=255 time=3.693 ms
+264 bytes from 10.184.0.13: icmp_seq=9 ttl=255 time=6.975 ms
+264 bytes from 10.184.0.13: icmp_seq=10 ttl=255 time=8.609 ms
+264 bytes from 10.184.0.13: icmp_seq=11 ttl=255 time=6.679 ms
+264 bytes from 10.184.0.13: icmp_seq=12 ttl=255 time=3.291 ms
+264 bytes from 10.184.0.13: icmp_seq=13 ttl=255 time=8.049 ms
+264 bytes from 10.184.0.13: icmp_seq=14 ttl=255 time=3.376 ms
+264 bytes from 10.184.0.13: icmp_seq=15 ttl=255 time=3.315 ms
+264 bytes from 10.184.0.13: icmp_seq=16 ttl=255 time=82.499 ms
+264 bytes from 10.184.0.13: icmp_seq=17 ttl=255 time=67.251 ms
+264 bytes from 10.184.0.13: icmp_seq=18 ttl=255 time=114.254 ms
+264 bytes from 10.184.0.13: icmp_seq=19 ttl=255 time=6.168 ms
+264 bytes from 10.184.0.13: icmp_seq=20 ttl=255 time=4.709 ms
+264 bytes from 10.184.0.13: icmp_seq=21 ttl=255 time=4.808 ms
+264 bytes from 10.184.0.13: icmp_seq=22 ttl=255 time=7.730 ms
+264 bytes from 10.184.0.13: icmp_seq=23 ttl=255 time=7.869 ms
+264 bytes from 10.184.0.13: icmp_seq=24 ttl=255 time=10.249 ms
+264 bytes from 10.184.0.13: icmp_seq=25 ttl=255 time=4.397 ms
+264 bytes from 10.184.0.13: icmp_seq=26 ttl=255 time=3.663 ms
+264 bytes from 10.184.0.13: icmp_seq=27 ttl=255 time=5.089 ms
+264 bytes from 10.184.0.13: icmp_seq=28 ttl=255 time=3.394 ms
+264 bytes from 10.184.0.13: icmp_seq=29 ttl=255 time=4.619 ms
+
+--- 10.184.0.13 ping statistics ---
+30 packets transmitted, 30 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 2.937/18.818/114.254/31.554 ms

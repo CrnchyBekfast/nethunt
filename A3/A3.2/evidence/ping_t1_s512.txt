@@ -1,0 +1,35 @@
+PING 10.184.0.13 (10.184.0.13): 512 data bytes
+520 bytes from 10.184.0.13: icmp_seq=0 ttl=255 time=3.399 ms
+520 bytes from 10.184.0.13: icmp_seq=1 ttl=255 time=3.351 ms
+520 bytes from 10.184.0.13: icmp_seq=2 ttl=255 time=2.755 ms
+520 bytes from 10.184.0.13: icmp_seq=3 ttl=255 time=3.453 ms
+520 bytes from 10.184.0.13: icmp_seq=4 ttl=255 time=24.312 ms
+520 bytes from 10.184.0.13: icmp_seq=5 ttl=255 time=2.617 ms
+520 bytes from 10.184.0.13: icmp_seq=6 ttl=255 time=45.748 ms
+520 bytes from 10.184.0.13: icmp_seq=7 ttl=255 time=3.599 ms
+520 bytes from 10.184.0.13: icmp_seq=8 ttl=255 time=4.971 ms
+520 bytes from 10.184.0.13: icmp_seq=9 ttl=255 time=3.177 ms
+520 bytes from 10.184.0.13: icmp_seq=10 ttl=255 time=8.300 ms
+520 bytes from 10.184.0.13: icmp_seq=11 ttl=255 time=8.849 ms
+520 bytes from 10.184.0.13: icmp_seq=12 ttl=255 time=2.717 ms
+520 bytes from 10.184.0.13: icmp_seq=13 ttl=255 time=3.752 ms
+520 bytes from 10.184.0.13: icmp_seq=14 ttl=255 time=7.126 ms
+520 bytes from 10.184.0.13: icmp_seq=15 ttl=255 time=8.086 ms
+520 bytes from 10.184.0.13: icmp_seq=16 ttl=255 time=3.648 ms
+520 bytes from 10.184.0.13: icmp_seq=17 ttl=255 time=3.496 ms
+520 bytes from 10.184.0.13: icmp_seq=18 ttl=255 time=2.771 ms
+520 bytes from 10.184.0.13: icmp_seq=19 ttl=255 time=2.984 ms
+520 bytes from 10.184.0.13: icmp_seq=20 ttl=255 time=20.331 ms
+520 bytes from 10.184.0.13: icmp_seq=21 ttl=255 time=7.084 ms
+520 bytes from 10.184.0.13: icmp_seq=22 ttl=255 time=5.467 ms
+520 bytes from 10.184.0.13: icmp_seq=23 ttl=255 time=3.474 ms
+520 bytes from 10.184.0.13: icmp_seq=24 ttl=255 time=2.957 ms
+520 bytes from 10.184.0.13: icmp_seq=25 ttl=255 time=4.599 ms
+520 bytes from 10.184.0.13: icmp_seq=26 ttl=255 time=3.351 ms
+520 bytes from 10.184.0.13: icmp_seq=27 ttl=255 time=3.306 ms
+520 bytes from 10.184.0.13: icmp_seq=28 ttl=255 time=2.831 ms
+520 bytes from 10.184.0.13: icmp_seq=29 ttl=255 time=3.692 ms
+
+--- 10.184.0.13 ping statistics ---
+30 packets transmitted, 30 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 2.617/6.873/45.748/8.698 ms

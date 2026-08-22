@@ -1,0 +1,107 @@
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.apnic.net
+
+inetnum:      117.0.0.0 - 117.255.255.255
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2007-01
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '117.236.64.0 - 117.236.127.255'
+
+% Abuse contact for '117.236.64.0 - 117.236.127.255' is 'abuse1@bsnl.co.in'
+
+inetnum:        117.236.64.0 - 117.236.127.255
+netname:        BSNL-GSM-NorthZone
+descr:          BSNL GSM North Zone, O/o Sr GM (CMTS), NC, Chandigarh
+country:        IN
+admin-c:        JS2127-AP
+tech-c:         RV131-AP
+abuse-c:        AB1061-AP
+status:         ALLOCATED NON-PORTABLE
+mnt-by:         MAINT-IN-PER-DOT
+mnt-irt:        IRT-BSNL-IN
+last-modified:  2021-07-15T07:17:37Z
+source:         APNIC
+
+irt:            IRT-BSNL-IN
+address:        Internet Cell
+address:        Bharat Sanchar Nigam Limited.
+address:        8th Floor,148-B Statesman House
+address:        Barakhamba Road, New Delhi - 110 001
+e-mail:         abuse1@bsnl.co.in
+abuse-mailbox:  abuse1@bsnl.co.in
+admin-c:        NC83-AP
+tech-c:         CGMD1-AP
+auth:           # Filtered
+remarks:        abuse1@bsnl.co.in was validated on 2026-02-09
+mnt-by:         MAINT-IN-DOT
+last-modified:  2026-02-09T05:43:59Z
+source:         APNIC
+
+role:           ABUSE BSNLIN
+country:        ZZ
+address:        Internet Cell
+address:        Bharat Sanchar Nigam Limited.
+address:        8th Floor,148-B Statesman House
+address:        Barakhamba Road, New Delhi - 110 001
+phone:          +000000000
+e-mail:         abuse1@bsnl.co.in
+admin-c:        NC83-AP
+tech-c:         CGMD1-AP
+nic-hdl:        AB1061-AP
+remarks:        Generated from irt object IRT-BSNL-IN
+remarks:        abuse1@bsnl.co.in was validated on 2026-02-09
+abuse-mailbox:  abuse1@bsnl.co.in
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-02-09T05:44:44Z
+source:         APNIC
+
+person:         Jitender Setia
+address:        Addl GM (P&A), O/o Sr GM (CMTS), NC, Chandigarh
+country:        IN
+phone:          +91-172-2271033
+fax-no:         +91-172-2271033
+e-mail:         dgmdevnc@gmail.com
+nic-hdl:        JS2127-AP
+mnt-by:         MAINT-IN-PER-DOT
+last-modified:  2012-12-10T09:50:52Z
+source:         APNIC
+
+person:         Rajiv Verma
+address:        SDE (IN-Opn-III), O/o Sr GM (CMTS), NC, Chandigarh
+country:        IN
+phone:          +91-172-2271033
+fax-no:         +91-172-2271033
+e-mail:         rajiv6789@gmail.com
+nic-hdl:        RV131-AP
+mnt-by:         MAINT-IN-PER-DOT
+last-modified:  2012-12-10T09:51:08Z
+source:         APNIC
+
+% Information related to '117.236.114.0/24AS9829'
+
+route:          117.236.114.0/24
+origin:         AS9829
+descr:          Bharat Sanchar Nigam Ltd
+                Bharat Sanchar Nigam Limited
+                Bharat Sanchar Bhawan, Harish Chandra Mathur Lane, Janpath
+                India
+mnt-by:         MAINT-IN-DOT
+last-modified:  2026-02-24T12:55:06Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+

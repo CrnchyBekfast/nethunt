@@ -1,0 +1,108 @@
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.apnic.net
+
+inetnum:      59.0.0.0 - 59.255.255.255
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2004-04
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '59.144.224.0 - 59.144.239.255'
+
+% Abuse contact for '59.144.224.0 - 59.144.239.255' is 'ip.misuse@airtel.com'
+
+inetnum:        59.144.224.0 - 59.144.239.255
+netname:        BHARTI-IN
+descr:          Infrastructer
+descr:          DSL UP West Circle
+descr:          Bharti Infotel Ltd.
+descr:          234 , Okhla Phase III
+descr:          New Delhi
+descr:          India
+country:        IN
+admin-c:        NA40-AP
+tech-c:         NA40-AP
+abuse-c:        AB913-AP
+status:         ALLOCATED NON-PORTABLE
+mnt-by:         MAINT-IN-BBIL
+mnt-irt:        IRT-BHARTI-IN
+last-modified:  2021-01-24T23:22:22Z
+source:         APNIC
+
+irt:            IRT-BHARTI-IN
+address:        Bharti Airtel Ltd.
+address:        ISP Division - Transport Network Group
+address:        234 , Okhla Industrial Estate,
+address:        Phase III, New Delhi-110020, INDIA
+e-mail:         ip.misuse@airtel.com
+abuse-mailbox:  ip.misuse@airtel.com
+admin-c:        NA40-AP
+tech-c:         NA40-AP
+auth:           # Filtered
+remarks:        ip.misuse@airtel.com
+remarks:        ip.misuse@airtel.com is invalid
+mnt-by:         MAINT-IN-BBIL
+last-modified:  2025-11-18T00:26:19Z
+source:         APNIC
+
+role:           ABUSE BHARTIIN
+country:        ZZ
+address:        Bharti Airtel Ltd.
+address:        ISP Division - Transport Network Group
+address:        234 , Okhla Industrial Estate,
+address:        Phase III, New Delhi-110020, INDIA
+phone:          +000000000
+e-mail:         ip.misuse@airtel.com
+admin-c:        NA40-AP
+tech-c:         NA40-AP
+nic-hdl:        AB913-AP
+remarks:        Generated from irt object IRT-BHARTI-IN
+remarks:        ip.misuse@airtel.com is invalid
+abuse-mailbox:  ip.misuse@airtel.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2025-09-04T17:25:50Z
+source:         APNIC
+
+person:         Network Administrator
+nic-hdl:        NA40-AP
+e-mail:         ilp.prov@airtel.com
+address:        Bharti Airtel Ltd.
+address:        ISP Division - Transport Network Group
+address:        Plot no.16 , Udyog Vihar , Phase -IV , Gurgaon - 122015 , Haryana , INDIA
+address:        Phase III, New Delhi-110020, INDIA
+phone:          +91-0124 4282528
+fax-no:         +91-124-4244017
+country:        IN
+mnt-by:         MAINT-IN-BBIL
+last-modified:  2026-04-27T23:42:43Z
+source:         APNIC
+
+% Information related to '59.144.234.0/24AS9498'
+
+route:          59.144.234.0/24
+descr:          BHARTI-IN
+descr:          Bharti Airtel Limited
+descr:          Class A ISP in INDIA .
+descr:          234 , OKHLA PHASE III ,
+descr:          NEW DELHI
+descr:          INDIA
+country:        IN
+origin:         AS9498
+mnt-by:         MAINT-IN-BBIL
+last-modified:  2008-09-04T07:55:03Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+
