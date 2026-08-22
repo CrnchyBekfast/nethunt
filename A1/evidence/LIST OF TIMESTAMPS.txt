@@ -1,0 +1,80 @@
+LIST OF TIMESTAMPS BY FILENAME
+
+
+LIST OF TIMESTAMPS BY FILENAME
+
+Filename: gateway_netstat.txt
+Date Modified: 20-08-2026 16:24 IST
+Target/Role: Gateway table via netstat (10.184.0.1 on en0)
+
+Filename: gateway_route-get.txt
+Date Modified: 20-08-2026 16:24 IST
+Target/Role: Gateway verification via route get 8.8.8.8
+
+Filename: ip_ifconfig.txt
+Date Modified: 20-08-2026 16:25 IST
+Target/Role: Client device IP configuration (10.184.20.203)
+
+Filename: dns_nslookup.txt
+Date Modified: 20-08-2026 16:27 IST
+Target/Role: DNS resolution of www.iitd.ac.in (10.10.211.212)
+
+Filename: dns_scutil.txt
+Date Modified: 20-08-2026 16:27 IST
+Target/Role: System DNS resolvers configuration (scutil --dns)
+
+Filename: dns_failover_bonus.txt
+Date Modified: 20-08-2026 16:28 IST
+Target/Role: DNS resolver failover observation
+
+Filename: dns_private-ip_bonus.txt
+Date Modified: 20-08-2026 16:28 IST
+Target/Role: Internal private IP resolution analysis
+
+Filename: dns_tcpdump.txt
+Date Modified: 20-08-2026 16:28 IST
+Target/Role: Packet trace of port 53 DNS queries/responses
+
+Filename: traceroute_www-iitd.txt
+Date Modified: 20-08-2026 16:37 IST
+Target/Role: Target T2 (www.iitd.ac.in) - Internal campus path
+
+Filename: traceroute_www-mit.txt
+Date Modified: 20-08-2026 16:41 IST
+Target/Role: Target T5 (www.mit.edu) - Akamai / Reliance Jio border egress route
+
+Filename: traceroute_iitb.txt
+Date Modified: 20-08-2026 16:50 IST
+Target/Role: Target T4 (www.iitb.ac.in) - Inter-campus transit path
+
+Filename: whois_hop1.txt
+Date Modified: 20-08-2026 16:52 IST
+Target/Role: WHOIS lookup for 72.14.204.62 (Google LLC boundary hop)
+
+Filename: whois_hop2.txt
+Date Modified: 20-08-2026 16:52 IST
+Target/Role: WHOIS lookup for 136.232.148.177 (Reliance Jio transit AS55836)
+
+Filename: whois_hop3.txt
+Date Modified: 20-08-2026 16:52 IST
+Target/Role: WHOIS lookup for 49.44.117.1 (Reliance Jio border subnet)
+
+Filename: session2_backup.txt
+Date Modified: 20-08-2026 16:55 IST
+Target/Role: Full terminal session 2 backup log
+
+Filename: traceroute_8888_collegewifi.txt
+Date Modified: 20-08-2026 17:21 IST
+Target/Role: Target T3 (8.8.8.8) traceroute over campus Wi-Fi
+
+Filename: session1_backup.txt
+Date Modified: 20-08-2026 17:25 IST
+Target/Role: Full terminal session 1 backup log
+
+Filename: traceroute_8888_hotspot.txt
+Date Modified: 20-08-2026 17:37 IST
+Target/Role: Target T3 (8.8.8.8) traceroute comparison over mobile hotspot / cellular path
+
+Filename: evidence_2024CS10388.jpeg
+Date Modified: 22-08-2026 12:46 IST
+Target/Role: Physical AP / wall port photo with handwritten placard
