@@ -1,0 +1,112 @@
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+refer:        whois.apnic.net
+
+inetnum:      49.0.0.0 - 49.255.255.255
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2010-08
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '49.32.0.0 - 49.47.255.255'
+
+% Abuse contact for '49.32.0.0 - 49.47.255.255' is 'ip.abuse@ril.com'
+
+inetnum:        49.32.0.0 - 49.47.255.255
+netname:        RELIANCEJIO-IN
+descr:          Reliance Jio Infocomm Limited
+country:        IN
+org:            ORG-RJIL1-AP
+admin-c:        RJIL1-AP
+tech-c:         RJIL1-AP
+abuse-c:        AR1022-AP
+status:         ALLOCATED PORTABLE
+remarks:        --------------------------------------------------------
+remarks:        To report network abuse, please contact mnt-irt
+remarks:        For troubleshooting, please contact tech-c and admin-c
+remarks:        Report invalid contact via www.apnic.net/invalidcontact
+remarks:        --------------------------------------------------------
+mnt-by:         APNIC-HM
+mnt-lower:      MAINT-IN-RELIANCEJIO
+mnt-routes:     MAINT-IN-RELIANCEJIO
+mnt-irt:        IRT-RELIANCEJIO-IN
+last-modified:  2020-08-19T13:07:30Z
+source:         APNIC
+
+irt:            IRT-RELIANCEJIO-IN
+address:        Reliance JIO INFOCOMM LTD GHANSOLI INDIA
+e-mail:         ip.abuse@ril.com
+abuse-mailbox:  ip.abuse@ril.com
+admin-c:        IBSP1-AP
+tech-c:         IBSP1-AP
+auth:           # Filtered
+remarks:        ip.abuse@ril.com was validated on 2026-02-18
+mnt-by:         MAINT-IN-RELIANCEJIO
+last-modified:  2026-02-18T13:42:51Z
+source:         APNIC
+
+organisation:   ORG-RJIL1-AP
+org-name:       Reliance Jio Infocomm Limited
+org-type:       LIR
+country:        IN
+address:        Reliance Coporate IT park LTD
+address:        Ghansoli NaviMumbai
+phone:          +912279670000
+fax-no:         +912279610099
+e-mail:         ip.management@ril.com
+mnt-ref:        APNIC-HM
+mnt-by:         APNIC-HM
+last-modified:  2023-09-05T02:15:41Z
+source:         APNIC
+
+role:           ABUSE RELIANCEJIOIN
+country:        ZZ
+address:        Reliance JIO INFOCOMM LTD GHANSOLI INDIA
+phone:          +000000000
+e-mail:         ip.abuse@ril.com
+admin-c:        IBSP1-AP
+tech-c:         IBSP1-AP
+nic-hdl:        AR1022-AP
+remarks:        Generated from irt object IRT-RELIANCEJIO-IN
+remarks:        ip.abuse@ril.com was validated on 2026-02-18
+abuse-mailbox:  ip.abuse@ril.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-02-18T13:43:21Z
+source:         APNIC
+
+role:           Reliance Jio Infocomm Limited
+address:        Reliance JIO INFOCOMM LTD GHANSOLI INDIA
+country:        IN
+phone:          +91-44770000
+e-mail:         ip.management@ril.com
+admin-c:        RJIL1-AP
+tech-c:         RJIL1-AP
+nic-hdl:        RJIL1-AP
+mnt-by:         MAINT-IN-RELIANCEJIO
+last-modified:  2016-03-09T23:55:07Z
+source:         APNIC
+
+% Information related to '49.44.117.0/24AS55836'
+
+route:          49.44.117.0/24
+origin:         AS55836
+descr:          Reliance Jio Infocomm Limited
+                Reliance Coporate IT park LTD
+                Ghansoli NaviMumbai
+mnt-by:         MAINT-IN-RELIANCEJIO
+last-modified:  2020-08-14T19:25:23Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+

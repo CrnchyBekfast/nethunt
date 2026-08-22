@@ -1,0 +1,331 @@
+[2026-08-19 14:59:28] netlab_gen roll=2024CS10388 day=1 window=2
+[2026-08-19 14:59:28] SEED_TAG=35278D0B
+[2026-08-19 14:59:28] platform=macOS-14.5-arm64-arm-64bit-Mach-O
+[2026-08-19 14:59:28] server=168.144.154.92
+
+[2026-08-19 14:59:28] server = 168.144.154.92
+[2026-08-19 14:59:28] === fixed measurements ===
+[2026-08-19 14:59:28] -- interface configuration --
+[2026-08-19 14:59:28] $ ifconfig
+lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384
+	options=1203<RXCSUM,TXCSUM,TXSTATUS,SW_TIMESTAMP>
+	inet 127.0.0.1 netmask 0xff000000
+	inet6 ::1 prefixlen 128 
+	inet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 
+	nd6 options=201<PERFORMNUD,DAD>
+gif0: flags=8010<POINTOPOINT,MULTICAST> mtu 1280
+stf0: flags=0<> mtu 1280
+anpi1: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
+	ether 2a:59:a1:69:fe:ac
+	media: none
+	status: inactive
+anpi0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
+	ether 2a:59:a1:69:fe:ab
+	media: none
+	status: inactive
+en3: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
+	ether 2a:59:a1:69:fe:8b
+	nd6 options=201<PERFORMNUD,DAD>
+	media: none
+	status: inactive
+en4: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
+	ether 2a:59:a1:69:fe:8c
+	nd6 options=201<PERFORMNUD,DAD>
+	media: none
+	status: inactive
+en1: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
+	options=460<TSO4,TSO6,CHANNEL_IO>
+	ether 36:72:c3:84:4e:80
+	media: autoselect <full-duplex>
+	status: inactive
+en2: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
+	options=460<TSO4,TSO6,CHANNEL_IO>
+	ether 36:72:c3:84:4e:84
+	media: autoselect <full-duplex>
+	status: inactive
+bridge0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=63<RXCSUM,TXCSUM,TSO4,TSO6>
+	ether 36:72:c3:84:4e:80
+	Configuration:
+		id 0:0:0:0:0:0 priority 0 hellotime 0 fwddelay 0
+		maxage 0 holdcnt 0 proto stp maxaddr 100 timeout 1200
+		root id 0:0:0:0:0:0 priority 0 ifcost 0 port 0
+		ipfilter disabled flags 0x0
+	member: en1 flags=3<LEARNING,DISCOVER>
+	        ifmaxaddr 0 port 8 priority 0 path cost 0
+	member: en2 flags=3<LEARNING,DISCOVER>
+	        ifmaxaddr 0 port 9 priority 0 path cost 0
+	nd6 options=201<PERFORMNUD,DAD>
+	media: <unknown type>
+	status: inactive
+ap1: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>
+	ether 72:a6:d8:c0:7f:cf
+	inet6 fe80::70a6:d8ff:fec0:7fcf%ap1 prefixlen 64 scopeid 0xb 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+en0: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>
+	ether 50:a6:d8:c0:7f:cf
+	inet6 fe80::1c9e:f1db:48b0:430f%en0 prefixlen 64 secured scopeid 0xc 
+	inet 10.184.20.203 netmask 0xffffe000 broadcast 10.184.31.255
+	inet6 2001:df4:e000:3fd2:4ce:9aa1:38b1:a355 prefixlen 64 autoconf secured 
+	inet6 2001:df4:e000:3fd2:f854:e50c:c1d5:7509 prefixlen 64 autoconf temporary 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+awdl0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>
+	ether 72:ef:ad:89:3e:7b
+	inet6 fe80::70ef:adff:fe89:3e7b%awdl0 prefixlen 64 scopeid 0xd 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+llw0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
+	ether 72:ef:ad:89:3e:7b
+	inet6 fe80::70ef:adff:fe89:3e7b%llw0 prefixlen 64 scopeid 0xe 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: inactive
+utun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+	inet6 fe80::7460:47cd:b2c9:ac5b%utun0 prefixlen 64 scopeid 0xf 
+	nd6 options=201<PERFORMNUD,DAD>
+utun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 2000
+	inet6 fe80::f1cb:3a34:6501:5f41%utun1 prefixlen 64 scopeid 0x10 
+	nd6 options=201<PERFORMNUD,DAD>
+utun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1000
+	inet6 fe80::ce81:b1c:bd2c:69e%utun2 prefixlen 64 scopeid 0x11 
+	nd6 options=201<PERFORMNUD,DAD>
+utun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1380
+	inet6 fe80::a979:d982:d43c:f3c8%utun3 prefixlen 64 scopeid 0x12 
+	nd6 options=201<PERFORMNUD,DAD>
+vmenet0: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
+	ether e2:8c:f2:7f:7c:bb
+	media: autoselect
+	status: active
+bridge100: flags=8a63<UP,BROADCAST,SMART,RUNNING,ALLMULTI,SIMPLEX,MULTICAST> mtu 1500
+	options=3<RXCSUM,TXCSUM>
+	ether 52:a6:d8:0c:38:64
+	inet 192.168.65.1 netmask 0xffffff00 broadcast 192.168.65.255
+	inet6 fe80::50a6:d8ff:fe0c:3864%bridge100 prefixlen 64 scopeid 0x14 
+	inet6 fd08:9175:7ea3:6c28:8b1:16d1:f903:8698 prefixlen 64 autoconf secured 
+	Configuration:
+		id 0:0:0:0:0:0 priority 0 hellotime 0 fwddelay 0
+		maxage 0 holdcnt 0 proto stp maxaddr 100 timeout 1200
+		root id 0:0:0:0:0:0 priority 0 ifcost 0 port 0
+		ipfilter disabled flags 0x0
+	member: vmenet0 flags=3<LEARNING,DISCOVER>
+	        ifmaxaddr 0 port 19 priority 0 path cost 0
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+
+[2026-08-19 14:59:28] -- routing table --
+[2026-08-19 14:59:28] $ netstat -nr -f inet
+Routing tables
+
+Internet:
+Destination        Gateway            Flags               Netif Expire
+default            10.184.0.1         UGScg                 en0       
+default            link#20            UCSIg           bridge100      !
+10.184/19          link#12            UCS                   en0      !
+10.184.0.1/32      link#12            UCS                   en0      !
+10.184.0.1         0:0:5e:0:1:f2      UHLWIir               en0   1092
+10.184.0.2         0:27:e3:88:96:8c   UHLWI                 en0    130
+10.184.0.209       link#12            UHLWIi                en0      !
+10.184.11.68       link#12            UHRLWI                en0      !
+10.184.12.150      link#12            UHLWIi                en0      !
+10.184.13.84       link#12            UHLWIi                en0      !
+10.184.16.251      link#12            UHLWIi                en0      !
+10.184.18.253      link#12            UHLWIi                en0      !
+10.184.20.31       link#12            UHRLWI                en0      !
+10.184.20.203/32   link#12            UCS                   en0      !
+10.184.20.203      50:a6:d8:c0:7f:cf  UHLWI                 lo0       
+10.184.24.255      link#12            UHLWIi                en0      !
+10.184.30.30       link#12            UHLWIi                en0      !
+10.184.31.255      ff:ff:ff:ff:ff:ff  UHLWbI                en0      !
+127                127.0.0.1          UCS                   lo0       
+127.0.0.1          127.0.0.1          UH                    lo0       
+127.255.255.255    127.0.0.1          UHW3I                 lo0   1949
+169.254            link#12            UCS                   en0      !
+192.168.65         link#20            UC              bridge100      !
+192.168.65.1       52.a6.d8.c.38.64   UHLWIi                lo0       
+192.168.65.3       52.54.0.80.82.79   UHLWIi          bridge100   1119
+192.168.65.255     ff.ff.ff.ff.ff.ff  UHLWbI          bridge100      !
+224.0.0/4          link#12            UmCS                  en0      !
+224.0.0.251        1:0:5e:0:0:fb      UHmLWI                en0       
+224.0.0.251        1:0:5e:0:0:fb      UHmLWIg         bridge100       
+239.192.152.143    1:0:5e:40:98:8f    UHmLWI                en0       
+239.255.255.250    1:0:5e:7f:ff:fa    UHmLWI                en0       
+255.255.255.255/32 link#12            UCS                   en0      !
+
+[2026-08-19 14:59:28] -- ping T2 www.iitd.ac.in --
+[2026-08-19 14:59:28] $ ping -c 20 www.iitd.ac.in
+PING www.iitd.ac.in (10.10.211.212): 56 data bytes
+64 bytes from 10.10.211.212: icmp_seq=0 ttl=62 time=5.084 ms
+64 bytes from 10.10.211.212: icmp_seq=1 ttl=62 time=2.666 ms
+64 bytes from 10.10.211.212: icmp_seq=2 ttl=62 time=2.860 ms
+64 bytes from 10.10.211.212: icmp_seq=3 ttl=62 time=2.290 ms
+64 bytes from 10.10.211.212: icmp_seq=4 ttl=62 time=3.135 ms
+64 bytes from 10.10.211.212: icmp_seq=5 ttl=62 time=2.678 ms
+64 bytes from 10.10.211.212: icmp_seq=6 ttl=62 time=2.439 ms
+64 bytes from 10.10.211.212: icmp_seq=7 ttl=62 time=2.238 ms
+64 bytes from 10.10.211.212: icmp_seq=8 ttl=62 time=2.629 ms
+64 bytes from 10.10.211.212: icmp_seq=9 ttl=62 time=6.484 ms
+64 bytes from 10.10.211.212: icmp_seq=10 ttl=62 time=2.135 ms
+64 bytes from 10.10.211.212: icmp_seq=11 ttl=62 time=2.150 ms
+64 bytes from 10.10.211.212: icmp_seq=12 ttl=62 time=2.677 ms
+64 bytes from 10.10.211.212: icmp_seq=13 ttl=62 time=2.204 ms
+64 bytes from 10.10.211.212: icmp_seq=14 ttl=62 time=6.598 ms
+64 bytes from 10.10.211.212: icmp_seq=15 ttl=62 time=5.990 ms
+64 bytes from 10.10.211.212: icmp_seq=16 ttl=62 time=2.529 ms
+64 bytes from 10.10.211.212: icmp_seq=17 ttl=62 time=2.268 ms
+64 bytes from 10.10.211.212: icmp_seq=18 ttl=62 time=2.960 ms
+64 bytes from 10.10.211.212: icmp_seq=19 ttl=62 time=6.491 ms
+
+--- www.iitd.ac.in ping statistics ---
+20 packets transmitted, 20 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 2.135/3.425/6.598/1.608 ms
+
+[2026-08-19 14:59:47] -- ping T3 8.8.8.8 --
+[2026-08-19 14:59:47] $ ping -c 20 8.8.8.8
+PING 8.8.8.8 (8.8.8.8): 56 data bytes
+64 bytes from 8.8.8.8: icmp_seq=0 ttl=112 time=43.627 ms
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=112 time=47.069 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=112 time=47.133 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=112 time=46.975 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=112 time=48.185 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=112 time=44.334 ms
+64 bytes from 8.8.8.8: icmp_seq=6 ttl=112 time=46.673 ms
+64 bytes from 8.8.8.8: icmp_seq=7 ttl=112 time=49.728 ms
+64 bytes from 8.8.8.8: icmp_seq=8 ttl=112 time=43.469 ms
+64 bytes from 8.8.8.8: icmp_seq=9 ttl=112 time=48.080 ms
+64 bytes from 8.8.8.8: icmp_seq=10 ttl=112 time=50.501 ms
+64 bytes from 8.8.8.8: icmp_seq=11 ttl=112 time=47.437 ms
+64 bytes from 8.8.8.8: icmp_seq=12 ttl=112 time=47.391 ms
+64 bytes from 8.8.8.8: icmp_seq=13 ttl=112 time=44.786 ms
+64 bytes from 8.8.8.8: icmp_seq=14 ttl=112 time=48.708 ms
+64 bytes from 8.8.8.8: icmp_seq=15 ttl=112 time=43.796 ms
+64 bytes from 8.8.8.8: icmp_seq=16 ttl=112 time=51.426 ms
+64 bytes from 8.8.8.8: icmp_seq=17 ttl=112 time=47.996 ms
+64 bytes from 8.8.8.8: icmp_seq=18 ttl=112 time=45.677 ms
+64 bytes from 8.8.8.8: icmp_seq=19 ttl=112 time=53.492 ms
+
+--- 8.8.8.8 ping statistics ---
+20 packets transmitted, 20 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 43.469/47.324/53.492/2.590 ms
+
+[2026-08-19 15:00:06] -- ping T4 www.iitb.ac.in --
+[2026-08-19 15:00:06] $ ping -c 20 www.iitb.ac.in
+PING www.iitb.ac.in (103.21.124.133): 56 data bytes
+Request timeout for icmp_seq 0
+Request timeout for icmp_seq 1
+Request timeout for icmp_seq 2
+Request timeout for icmp_seq 3
+Request timeout for icmp_seq 4
+Request timeout for icmp_seq 5
+Request timeout for icmp_seq 6
+Request timeout for icmp_seq 7
+Request timeout for icmp_seq 8
+Request timeout for icmp_seq 9
+Request timeout for icmp_seq 10
+Request timeout for icmp_seq 11
+Request timeout for icmp_seq 12
+Request timeout for icmp_seq 13
+Request timeout for icmp_seq 14
+Request timeout for icmp_seq 15
+Request timeout for icmp_seq 16
+Request timeout for icmp_seq 17
+Request timeout for icmp_seq 18
+
+--- www.iitb.ac.in ping statistics ---
+20 packets transmitted, 0 packets received, 100.0% packet loss
+
+[2026-08-19 15:00:36] -- ping T5 www.mit.edu --
+[2026-08-19 15:00:36] $ ping -c 20 www.mit.edu
+PING e9566.dscb.akamaiedge.net (118.215.155.66): 56 data bytes
+64 bytes from 118.215.155.66: icmp_seq=0 ttl=50 time=6.800 ms
+64 bytes from 118.215.155.66: icmp_seq=1 ttl=50 time=10.085 ms
+64 bytes from 118.215.155.66: icmp_seq=2 ttl=50 time=10.193 ms
+64 bytes from 118.215.155.66: icmp_seq=3 ttl=50 time=10.342 ms
+64 bytes from 118.215.155.66: icmp_seq=4 ttl=50 time=10.461 ms
+64 bytes from 118.215.155.66: icmp_seq=5 ttl=50 time=9.785 ms
+64 bytes from 118.215.155.66: icmp_seq=6 ttl=50 time=6.627 ms
+64 bytes from 118.215.155.66: icmp_seq=7 ttl=50 time=11.252 ms
+64 bytes from 118.215.155.66: icmp_seq=8 ttl=50 time=6.931 ms
+64 bytes from 118.215.155.66: icmp_seq=9 ttl=50 time=11.972 ms
+64 bytes from 118.215.155.66: icmp_seq=10 ttl=50 time=11.358 ms
+64 bytes from 118.215.155.66: icmp_seq=11 ttl=50 time=9.542 ms
+64 bytes from 118.215.155.66: icmp_seq=12 ttl=50 time=11.417 ms
+64 bytes from 118.215.155.66: icmp_seq=13 ttl=50 time=10.638 ms
+64 bytes from 118.215.155.66: icmp_seq=14 ttl=50 time=11.847 ms
+64 bytes from 118.215.155.66: icmp_seq=15 ttl=50 time=10.631 ms
+64 bytes from 118.215.155.66: icmp_seq=16 ttl=50 time=11.738 ms
+64 bytes from 118.215.155.66: icmp_seq=17 ttl=50 time=11.733 ms
+64 bytes from 118.215.155.66: icmp_seq=18 ttl=50 time=12.823 ms
+64 bytes from 118.215.155.66: icmp_seq=19 ttl=50 time=12.551 ms
+
+--- e9566.dscb.akamaiedge.net ping statistics ---
+20 packets transmitted, 20 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 6.627/10.436/12.823/1.759 ms
+
+[2026-08-19 15:00:55] -- traceroute T2 www.iitd.ac.in --
+[2026-08-19 15:00:55] $ traceroute -n -m 20 www.iitd.ac.in
+[2026-08-19 15:04:33] !! timed out after 150s
+
+[2026-08-19 15:04:33] -- traceroute T3 8.8.8.8 --
+[2026-08-19 15:04:33] $ traceroute -n -m 20 8.8.8.8
+ 1  10.184.0.13  3.013 ms  2.571 ms  2.485 ms
+ 2  10.255.109.100  2.612 ms  2.787 ms  2.531 ms
+ 3  10.255.107.3  3.361 ms  2.884 ms  3.410 ms
+ 4  10.119.233.65  3.286 ms  3.334 ms  3.127 ms
+ 5  10.1.207.69  40.294 ms  40.747 ms  41.160 ms
+ 6  10.1.200.137  40.524 ms  91.358 ms  41.837 ms
+ 7  10.255.238.254  40.565 ms
+    10.255.238.122  112.742 ms
+    10.255.237.94  45.193 ms
+ 8  10.152.7.214  47.519 ms  43.179 ms  42.647 ms
+ 9  72.14.204.62  43.872 ms  105.140 ms  43.248 ms
+10  * * *
+11  8.8.8.8  205.117 ms  44.829 ms  45.351 ms
+--- stderr ---
+traceroute to 8.8.8.8 (8.8.8.8), 20 hops max, 40 byte packets
+
+[2026-08-19 15:04:49] -- traceroute T4 www.iitb.ac.in --
+[2026-08-19 15:04:49] $ traceroute -n -m 20 www.iitb.ac.in
+ 1  10.184.0.13  3.407 ms  2.527 ms  2.466 ms
+ 2  10.255.109.100  2.527 ms  2.658 ms  2.624 ms
+ 3  10.255.107.3  3.063 ms  3.511 ms  3.532 ms
+ 4  10.119.233.65  3.643 ms  3.284 ms  3.025 ms
+ 5  10.1.207.69  6.352 ms  4.542 ms  10.900 ms
+ 6  10.1.207.122  5.791 ms  5.742 ms  6.236 ms
+ 7  10.120.123.118  4.713 ms  7.549 ms  4.693 ms
+ 8  10.1.207.121  43.742 ms  42.068 ms  42.663 ms
+ 9  10.1.200.137  43.460 ms  41.131 ms  42.066 ms
+10  10.255.237.94  42.220 ms
+    10.255.238.122  42.509 ms
+    10.255.238.254  42.124 ms
+11  10.119.249.49  39.913 ms  43.984 ms  40.960 ms
+12  10.119.249.50  42.261 ms  43.558 ms  47.922 ms
+13  10.10.10.1  42.058 ms  42.187 ms  41.954 ms
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+--- stderr ---
+traceroute to www.iitb.ac.in (103.21.124.133), 20 hops max, 40 byte packets
+
+[2026-08-19 15:06:35] -- traceroute T5 www.mit.edu --
+[2026-08-19 15:06:35] $ traceroute -n -m 20 www.mit.edu
+[2026-08-19 15:09:05] !! timed out after 150s
+
+[2026-08-19 15:09:05] === generated traffic ===
+[2026-08-19 15:11:53] === done ===

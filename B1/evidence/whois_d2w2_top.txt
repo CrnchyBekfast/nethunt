@@ -1,0 +1,97 @@
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+inet6num:     2400:0:0:0:0:0:0:0/12
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2006-10-03
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '2403:300::/32'
+
+% Abuse contact for '2403:300::/32' is 'Apple-NOC@apple.com'
+
+inet6num:       2403:300::/32
+netname:        APPLE-SG
+descr:          Apple South Asia Pte Ltd
+country:        SG
+org:            ORG-ASAP4-AP
+admin-c:        DA250-AP
+tech-c:         DA250-AP
+abuse-c:        AA2237-AP
+status:         ALLOCATED PORTABLE
+remarks:        --------------------------------------------------------
+remarks:        To report network abuse, please contact mnt-irt
+remarks:        For troubleshooting, please contact tech-c and admin-c
+remarks:        Report invalid contact via www.apnic.net/invalidcontact
+remarks:        --------------------------------------------------------
+mnt-by:         APNIC-HM
+mnt-lower:      MAINT-APPLE-SG
+mnt-routes:     MAINT-APPLE-SG
+mnt-irt:        IRT-APPLE-SG
+last-modified:  2021-01-14T05:00:57Z
+source:         APNIC
+
+irt:            IRT-APPLE-SG
+address:        7 Ang Mo Kio Street 64
+e-mail:         Apple-NOC@apple.com
+abuse-mailbox:  Apple-NOC@apple.com
+admin-c:        DA250-AP
+tech-c:         DA250-AP
+auth:           # Filtered
+remarks:        apple-noc@apple.com was validated on 2026-05-21
+mnt-by:         MAINT-APPLE-SG
+last-modified:  2026-05-21T16:25:22Z
+source:         APNIC
+
+organisation:   ORG-ASAP4-AP
+org-name:       Apple South Asia Pte Ltd
+org-type:       LIR
+country:        SG
+address:        7 Ang Mo Kio Street 64
+phone:          +65-64808818
+e-mail:         david_tay@apple.com
+mnt-ref:        APNIC-HM
+mnt-by:         APNIC-HM
+last-modified:  2023-09-05T02:15:55Z
+source:         APNIC
+
+role:           ABUSE APPLESG
+country:        ZZ
+address:        7 Ang Mo Kio Street 64
+phone:          +000000000
+e-mail:         Apple-NOC@apple.com
+admin-c:        DA250-AP
+tech-c:         DA250-AP
+nic-hdl:        AA2237-AP
+remarks:        Generated from irt object IRT-APPLE-SG
+remarks:        apple-noc@apple.com was validated on 2026-05-21
+abuse-mailbox:  Apple-NOC@apple.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-05-21T16:25:40Z
+source:         APNIC
+
+role:           DNS admin
+address:        7 Ang Mo Kio Street 64
+country:        SG
+phone:          +65-64815511
+e-mail:         dnsadmin@asia.apple.com
+admin-c:        DA250-AP
+tech-c:         DA250-AP
+nic-hdl:        DA250-AP
+mnt-by:         MAINT-APPLE-SG
+last-modified:  2012-01-31T04:48:47Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+

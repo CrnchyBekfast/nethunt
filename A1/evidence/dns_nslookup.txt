@@ -1,0 +1,7 @@
+nslookup www.iitd.ac.in
+Server:		2001:df4:e000:26::202
+Address:	2001:df4:e000:26::202#53
+
+Non-authoritative answer:
+Name:	www.iitd.ac.in
+Address: 10.10.211.212

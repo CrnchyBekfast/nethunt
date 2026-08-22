@@ -1,0 +1,10 @@
+# Large capture files (2.75 GB in D1_W1 alone — far over GitHub's 100 MB/file limit)
+*.pcapng
+
+# Large raw ping log
+A3/A3.3/evidence/ping_overnight.txt
+
+# Python artifacts
+__pycache__/
+*.pyc
+.DS_Store

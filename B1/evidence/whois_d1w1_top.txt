@@ -1,0 +1,100 @@
+% IANA WHOIS server
+% for more information on IANA, visit http://www.iana.org
+% This query returned 1 object
+
+inet6num:     2400:0:0:0:0:0:0:0/12
+organisation: APNIC
+status:       ALLOCATED
+
+whois:        whois.apnic.net
+
+changed:      2006-10-03
+source:       IANA
+
+# whois.apnic.net
+
+% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '2406:da00::/24'
+
+% Abuse contact for '2406:da00::/24' is 'trustandsafety@support.aws.com'
+
+inet6num:       2406:da00::/24
+netname:        AMAZON-AS-AP
+descr:          Amazon.com, Inc.
+descr:          605 5th Ave S
+country:        US
+org:            ORG-AI2-AP
+admin-c:        AARP1-AP
+tech-c:         AARP1-AP
+abuse-c:        AA1446-AP
+status:         ALLOCATED PORTABLE
+remarks:        --------------------------------------------------------
+remarks:        To report network abuse, please contact mnt-irt
+remarks:        For troubleshooting, please contact tech-c and admin-c
+remarks:        Report invalid contact via www.apnic.net/invalidcontact
+remarks:        --------------------------------------------------------
+mnt-by:         APNIC-HM
+mnt-lower:      MAINT-AMAZON-AS-AP
+mnt-routes:     MAINT-AMAZON-AS-AP
+mnt-irt:        IRT-AMAZON-AS-AP1
+last-modified:  2020-05-16T06:35:35Z
+source:         APNIC
+
+irt:            IRT-AMAZON-AS-AP1
+address:        Bedok Central Post Office PO Box 482
+e-mail:         ipmanagement@amazon.com
+abuse-mailbox:  trustandsafety@support.aws.com
+admin-c:        EC527-AP
+tech-c:         EC527-AP
+auth:           # Filtered
+remarks:        ipmanagement@amazon.com was validated on 2026-04-08
+remarks:        trustandsafety@support.aws.com is invalid
+mnt-by:         MAINT-AMAZON-AS-AP
+last-modified:  2026-08-20T15:27:59Z
+source:         APNIC
+
+organisation:   ORG-AI2-AP
+org-name:       Amazon.com, Inc.
+org-type:       LIR
+country:        US
+address:        605 5th Ave S
+phone:          +01-206-266-6551
+e-mail:         ipmanagement@amazon.com
+mnt-ref:        APNIC-HM
+mnt-by:         APNIC-HM
+last-modified:  2023-09-05T02:15:21Z
+source:         APNIC
+
+role:           ABUSE AMAZONASAP1
+country:        ZZ
+address:        Bedok Central Post Office PO Box 482
+phone:          +000000000
+e-mail:         ipmanagement@amazon.com
+admin-c:        EC527-AP
+tech-c:         EC527-AP
+nic-hdl:        AA1446-AP
+remarks:        Generated from irt object IRT-AMAZON-AS-AP1
+remarks:        ipmanagement@amazon.com was validated on 2026-04-08
+remarks:        trustandsafety@support.aws.com is invalid
+abuse-mailbox:  trustandsafety@support.aws.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-08-20T15:28:20Z
+source:         APNIC
+
+role:           AMAZON ASIA-PACIFIC RESOURCES PRIVATE LIMITED - ne
+address:        Bedok Central Post Office PO Box 482
+country:        SG
+phone:          +1 -206-266-2187
+e-mail:         aes-noc@amazon.com
+admin-c:        AARP1-AP
+tech-c:         AARP1-AP
+nic-hdl:        AARP1-AP
+mnt-by:         MAINT-AMAZON-AP-RESOURCES-SG
+last-modified:  2011-04-28T08:05:16Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.48 (WHOIS-SG1)
+
+
